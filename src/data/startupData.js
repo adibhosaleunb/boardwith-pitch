@@ -223,28 +223,31 @@ export const slides = [
     title: 'Prototype',
     layout: 'L3',
     headline: 'The pilot runs today, end to end, on our own stack.',
-    // To show real screenshots, put three images in public/images/ and set
-    // `shot` on the first three steps (landscape, names and documents masked).
+    // App screens from the Figma file (app UI v2, sample data), exported from
+    // Boardwith_UI_draft.zip: 1·03 What would you like to do?, 5·20 Your
+    // checks, 3·10 Your match, 2·08 Pay a refundable deposit. The tags give
+    // the live pilot's status for each step.
+    shotsTag: 'Screens: our app prototype in Figma · sample data',
     steps: [
-      { icon: 'signup', title: 'Sign-up', detail: 'Families and companions sign up at boardwith.com', status: 'Live since 27 Oct', shot: '' },
-      { icon: 'id', title: 'ID and selfie check', detail: 'Stripe Identity, for both sides; Certn record check for companions', status: 'Live', shot: '' },
-      { icon: 'match', title: 'Screening and matching', detail: 'Our team console screens sign-ups and matches whole journeys', status: 'Live: first match made', shot: '' },
-      { icon: 'deposit', title: 'Deposit held', detail: 'Refundable, held until the traveller lands', status: 'Built; opens after legal review', shot: '' },
+      { icon: 'signup', title: 'Sign-up', detail: 'Families and companions sign up at boardwith.com', status: 'Live since 27 Oct', shot: '/images/proto-signup.webp', shotAlt: 'App prototype: What would you like to do? Book a companion for family, for myself, or offer help on my own flights.' },
+      { icon: 'id', title: 'ID and selfie check', detail: 'Stripe Identity for both sides; Certn for companions', status: 'Live', shot: '/images/proto-checks.webp', shotAlt: 'App prototype: two checks before any match, ID and selfie verified and a Canadian criminal record check.' },
+      { icon: 'match', title: 'Screening and matching', detail: 'Our team console screens sign-ups and matches whole journeys', status: 'Live: first match made', shot: '/images/proto-match.webp', shotAlt: 'App prototype: your match, a checked companion on the same flights, both legs, with both checks clear.' },
+      { icon: 'deposit', title: 'Deposit held', detail: 'Refundable, held until the traveller lands', status: 'Built; opens after legal review', shot: '/images/proto-deposit.webp', shotAlt: 'App prototype: pay a refundable C$275 deposit, fully refunded if no match is confirmed.' },
     ],
     loop: [
-      { title: 'Tests', text: '22 sign-ups in 30 days and 16 routes gave 1 match. Trip one runs end to end on JHSC prototype funding.' },
+      { title: 'Tests', text: '22 sign-ups and 16 routes gave 1 match. Trip one runs end to end on JHSC funding.' },
       { title: 'Insights', text: 'Families say yes to the fare. Our own legal review is what keeps deposits closed.' },
       { title: 'Next', text: 'A mobile app (React Native): matching, checks, payment and trip chat in one flow.' },
     ],
-    sources: ['Boardwith pilot and dashboard, 27 October–1 December 2026. JHSC Accelerator Prototype Funding, November 2026.'],
+    sources: ['Screens: Boardwith app UI v2 (Figma), sample data. Boardwith pilot and dashboard, 27 October–1 December 2026. JHSC Accelerator Prototype Funding, November 2026.'],
     timing: { five: 29, twenty: 29 },
     notes: {
-      five: '“This isn’t a concept. Our pilot went live on October 27th. Families and companions sign up at boardwith.com, Stripe Identity checks their IDs, and our team console screens and matches them. The deposit payment is built and opens after our legal review. Twenty-two sign-ups in the last month gave us our first match. Prototype funding now pays for that first trip end to end, and the mobile app comes next.”',
+      five: '“Our pilot went live on October 27th, and these are the app screens we’re building on it. Families and companions sign up at boardwith.com, Stripe Identity checks their IDs, and our team console screens and matches them. The deposit payment is built and opens after our legal review. Twenty-two sign-ups in the last month gave us our first match. Prototype funding now pays for that first trip end to end, and the mobile app comes next.”',
       twenty: [
         'Rubric: prototype quality, understandable and well explained. The course’s order on this slide: progress (the four steps), tests, insights, vision.',
         'Built by: the sign-up API, Stripe Identity and the deposit by Adarsh; the team console by Aditya. Trip chat and masked calls are not built yet: say “next”, never “live”.',
         'The prototype-funded test: one hand-matched trip on our own stack, plus three companions through full verification, logging cost, turnaround and team-hours. We report on 8 January.',
-        'Stronger with real screenshots: add three (sign-up form, screening page with names masked, a completed ID check with the document masked) and set `shot` on steps 1–3.',
+        'The screens are the app prototype in Figma (app UI v2, 55 screens), with sample data: sign-up (03), the two checks (20), your match (10) and the refundable deposit (08). The tags are the live pilot, which runs on the web today. Never say the app is live.',
       ],
     },
   },

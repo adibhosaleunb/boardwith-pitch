@@ -8,7 +8,7 @@
 > | 2 | Problem: airline help stops at each gate (45 min, 25–30 min, 30%+) | Problem and pain points, justified with data |
 > | 3 | Research: 59%, 77%, 58%; what we heard; what we changed | Problem and market, justified with data |
 > | 4 | Solution and value proposition: "Peace of mind for families, without buying a second ticket." | Value proposition |
-> | 5 | Prototype: sign-up, ID check, screening and matching, deposit, each with its status; tests, insights, next | Prototype / proof of concept |
+> | 5 | Prototype: four app screens from the Figma prototype (sign-up, the two checks, your match, the refundable deposit), each with the live pilot's status; tests, insights, next | Prototype / proof of concept |
 > | 6 | Market: TAM C$134–193M, SAM C$41–59M, SOM ≈ C$6M bookings in year 3 (circles to scale); year 1, after the pilot: 372 | Target market and viability |
 > | 7 | Competition: feature comparison, our column highlighted; airline help "based on screening" | Benefit, competitive advantage, differentiation |
 > | 8 | Team: photos, roles, a first line tying each person to the problem; Mitacs (approved) and supporters | Team, values aligned with the problem |
@@ -20,7 +20,7 @@
 >
 > **Before the pitch:**
 > 1. App screens on slide 4 (optional): export three phone screens from Figma (app UI v2) as PNG to `public/images/` and set `app.items[].src` on the solution slide in `src/data/startupData.js`. When all three are set they replace the illustration.
-> 2. Pilot screenshots on slide 5 (optional): set `shot` on steps 1–3; they replace the icon tiles.
+> 2. Slide 5's phones are exported from `Boardwith_UI_draft.zip` (app UI v2): 1·03, 5·20, 3·10 and 2·08, cropped from the 390 × 844 frames at 3× and saved as `public/images/proto-*.webp`. To swap a screen, export another frame and change that step's `shot`.
 > 3. Update slide 10's traction numbers from the dashboard the night before, and the matching sentence in its script.
 > 4. Run `npm run build && npm run check`.
 

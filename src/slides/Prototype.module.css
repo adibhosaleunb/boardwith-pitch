@@ -125,6 +125,81 @@
   padding-top: 12px;
 }
 
+/* App screens: the phone rises out of a taller mist tile, cropped at its
+   bottom edge; the step number sits on the tile instead of the rail. */
+.withShots .rail {
+  display: none;
+}
+
+.shotsTag {
+  position: absolute;
+  top: 116px;
+  right: 120px;
+}
+
+.phoneTile {
+  position: relative;
+  height: 346px;
+  margin-top: 0;
+  align-items: flex-start;
+  padding-top: 30px;
+}
+
+.badge {
+  position: absolute;
+  left: 18px;
+  top: 18px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--bw-teal-700);
+  color: var(--bw-paper);
+  font-family: var(--font-display);
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.phone {
+  flex: none;
+  width: 236px;
+  overflow: hidden;
+  border: 8px solid var(--bw-teal-900);
+  border-radius: 38px;
+  background: var(--bw-paper);
+}
+
+.phoneImg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+:global(.is-reading) .shotsTag {
+  position: static;
+  margin-top: 12px;
+}
+
+:global(.is-reading) .phoneTile {
+  height: 220px;
+  padding-top: 16px;
+}
+
+:global(.is-reading) .phone {
+  width: 140px;
+  border-width: 5px;
+  border-radius: 22px;
+}
+
+:global(.is-reading) .badge {
+  width: 32px;
+  height: 32px;
+  font-size: 18px;
+}
+
 :global(.is-reading) .wrap {
   height: auto;
 }
@@ -158,4 +233,22 @@
 
 :global(.is-reading) .sources {
   padding-top: 20px;
+}
+
+/* With app screens: tighter rhythm so the strip and print sources fit. */
+.withShots .steps {
+  margin-top: 30px;
+}
+
+.withShots .title {
+  margin-top: 16px;
+}
+
+.withShots .status {
+  margin-top: 10px;
+}
+
+.withShots .loop {
+  margin-top: 26px;
+  padding-top: 18px;
 }
