@@ -1,4 +1,4 @@
-import { company, slides } from '../data/startupData.js';
+import { company, slides, output } from '../data/startupData.js';
 import { useDeck } from '../lib/DeckContext.js';
 import styles from './Slide.module.css';
 
@@ -27,7 +27,7 @@ export default function Slide({ slide, total = CORE_TOTAL, active = true, theme,
       data-slide={slide.id}
     >
       {children}
-      {mode === 'print' && (
+      {mode === 'print' && output.printLine && (
         <p className={styles.printLine} data-print-line="">
           {company.printLine}
         </p>

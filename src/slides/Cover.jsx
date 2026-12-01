@@ -1,4 +1,4 @@
-import { company, images } from '../data/startupData.js';
+import { company, images, output } from '../data/startupData.js';
 import Slide from '../components/Slide.jsx';
 import Headline from '../components/Headline.jsx';
 import Lockup from '../components/Lockup.jsx';
@@ -21,7 +21,7 @@ export default function Cover({ slide, active }) {
           </p>
           <p>{company.email}</p>
           <p>{company.website}</p>
-          <p className={`${typo.caption} ${s.confidential}`}>{company.confidentialLine}</p>
+          {output.coverConfidential ? <p className={`${typo.caption} ${s.confidential}`}>{company.confidentialLine}</p> : null}
         </div>
       </div>
       <div className={s.window}>

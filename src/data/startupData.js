@@ -28,6 +28,12 @@ export const company = {
   website: 'boardwith.com',
 };
 
+// Submission copy: the ?print PDF carries no sources line, no "Pre-seed.
+// Confidential." line and no confidentiality note on the cover. Sources stay
+// in the speaker notes and in phone reading mode. Set any to true for an
+// investor send-ahead.
+export const output = { printSources: false, printLine: false, coverConfidential: false };
+
 // The live pitch: the notes tab label and the timer's countdown.
 export const pitch = { shortLabel: '5 min', shortSeconds: 300, longLabel: 'Notes', longSeconds: 300 };
 

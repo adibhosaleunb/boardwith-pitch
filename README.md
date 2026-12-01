@@ -16,7 +16,7 @@
 > | 10 | Road map, traction and ask: 17 travellers, 5 companions, 1 match, 22 sign-ups in 30 days; dated milestones; C$100,000 as 12 months of runway to a seed round, use of funds with amounts (founder paid months 5–12; Mitacs pays months 1–4); what this room can give | Ask |
 > | 11 | Close: logo, "The gates change. The face doesn't.", "With Boardwith, you can match right, so you travel light.", contact | Easy follow-up (the course's last step) |
 >
-> The notes tabs read **5 min** (the script, about 680 words, 4:54 on the timer's per-slide targets) and **Notes** (delivery notes and the answers to have ready for Q&A). No backup slides; leave slide 11 up during Q&A. Interviewees aren't named on screen. Keys 1–9 and 0 jump to slides 1–10; End goes to slide 11. `/?print` gives an 11-page PDF with sources on every page.
+> The notes tabs read **5 min** (the script, about 680 words, 4:54 on the timer's per-slide targets) and **Notes** (delivery notes and the answers to have ready for Q&A). No backup slides; leave slide 11 up during Q&A. Interviewees aren't named on screen. Keys 1–9 and 0 jump to slides 1–10; End goes to slide 11. `/?print` gives the 11-page submission PDF: no sources line, no "Pre-seed. Confidential." line and no confidentiality note on the cover (switch them back on with `output` in `src/data/startupData.js`). Sources stay in the speaker notes and phone reading mode.
 >
 > **Before the pitch:**
 > 1. App screens on slide 4 (optional): export three phone screens from Figma (app UI v2) as PNG to `public/images/` and set `app.items[].src` on the solution slide in `src/data/startupData.js`. When all three are set they replace the illustration.
