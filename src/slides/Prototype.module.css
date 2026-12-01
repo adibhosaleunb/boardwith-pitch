@@ -125,6 +125,97 @@
   padding-top: 12px;
 }
 
+/* Road map: shorter tiles, then the dated milestones along a line. */
+.compact .tile {
+  height: 120px;
+}
+
+.compact .icon {
+  width: 60px;
+  height: 60px;
+}
+
+.timeline {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  column-gap: 20px;
+  margin-top: 52px;
+  padding-top: 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 11px;
+  height: 2px;
+  background: var(--bw-grey-300);
+}
+
+.timeline li {
+  position: relative;
+}
+
+.mDot {
+  position: relative;
+  display: block;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+}
+
+.mDone .mDot {
+  background: var(--bw-teal-700);
+}
+
+.mNext .mDot {
+  background: var(--bw-paper);
+  border: 3px solid var(--bw-teal-700);
+}
+
+.mWhen {
+  margin-top: 16px;
+  font-family: var(--font-text);
+  font-size: 30px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: var(--bw-teal-900);
+}
+
+.mNext .mWhen {
+  color: var(--bw-teal-700);
+}
+
+.mWhat {
+  margin-top: 6px;
+  font-family: var(--font-text);
+  font-size: 26px;
+  line-height: 1.3;
+  color: var(--bw-grey-600);
+  text-wrap: pretty;
+}
+
+.mDone .mWhat {
+  color: var(--bw-teal-900);
+}
+
+:global(.is-reading) .timeline {
+  grid-template-columns: 1fr;
+  row-gap: 12px;
+  margin-top: 24px;
+}
+
+:global(.is-reading) .timeline::before {
+  display: none;
+}
+
+:global(.is-reading) .mWhen,
+:global(.is-reading) .mWhat {
+  font-size: clamp(14px, 4vw, 17px);
+}
+
 :global(.is-reading) .wrap {
   height: auto;
 }

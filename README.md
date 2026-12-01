@@ -1,26 +1,28 @@
 # Boardwith investor deck
 
-> **Branch `cs6971-final-pitch`** (1 December 2026): the CS 3971/6971 final pitch, 7 or 9 December 2026. **5 minutes, 10 slides, then Q&A.** Built from `final-pitch` (numbers as of 19 November) and reordered to the course's "How to pitch" structure (Dominic Blakely, 30 November 2026). Deployed on Vercel (`vercel.json`); give it its own Vercel project that tracks this branch.
+> **Branch `cs6971-final-pitch`** (1 December 2026): the CS 3971/6971 final pitch, 7 or 9 December 2026. **5 minutes, 11 slides, then Q&A.** Built from `final-pitch` and set in the order of the last slide of the course's "How to pitch" deck (Dominic Blakely, 30 November 2026). Traction is the Boardwith dashboard on 1 December 2026; Mitacs Accelerate was approved that day. Deployed on Vercel (`vercel.json`); give it its own Vercel project that tracks this branch.
 >
 > | # | Slide (course order) | Rubric line it answers |
 > | --- | --- | --- |
-> | 1 | Introduction and hook: logo, sector, contact; the story is the hook | Organized, professional, enthusiastic |
-> | 2 | Problem: airline help stops at each gate (45 min, 25–30 min, 30%+) | Problem and pain points, justified with data |
-> | 3 | Research: 59%, 77%, 58%; what we heard; what we changed | Problem and market, justified with data |
-> | 4 | Solution and value proposition: "Peace of mind for families, without buying a second ticket." | Value proposition |
-> | 5 | Prototype: sign-up, ID check, screening and matching, deposit, each with its status; tests, insights, next | Prototype / proof of concept |
+> | 1 | Introduction: logo, sector, contact | Organized, professional |
+> | 2 | Hook: the founder's mother's route, Fredericton to Indore; Dubai is where a stranger helped | Problem, made real |
+> | 3 | Problem: airline help stops at each gate (45 min, 25–30 min, 30%+) | Problem and pain points, with data |
+> | 4 | Research: 59%, 77%, 58%; what we heard; what we changed | Problem and market, with data |
+> | 5 | Solution and value proposition: "Peace of mind for families, without buying a second ticket." | Value proposition |
 > | 6 | Market: TAM C$134–193M, SAM C$41–59M, SOM ≈ C$6M bookings in year 3 (circles to scale) | Target market and viability |
-> | 7 | Competition: feature comparison, our column highlighted | Benefit, competitive advantage, differentiation |
-> | 8 | Team: photos, roles, a first line tying each person to the problem; who supports us | Team, values aligned with the problem |
-> | 9 | Financial model: the C$275 → ≈ C$27 waterfall, break-even (≈ 229 trips a month), three-year forecast | Basic financial model and forecast |
-> | 10 | Road map, traction and ask: 6 / 10 / 1, dated milestones, C$75,000 SAFE, what this room can give, close and contact | Ask and wrap-up |
+> | 7 | Competition: feature comparison, our column highlighted; airline help "based on screening" | Competitive advantage |
+> | 8 | Team: photos, roles, a first line tying each person to the problem; Mitacs (approved) and supporters | Team |
+> | 9 | Road map: the pilot's four steps with their status, then dated milestones | Prototype |
+> | 10 | Finance and traction: dashboard numbers (17 travellers, 5 companions, 16 routes, 1 match, 22 sign-ups in 30 days), the C$275 → ≈ C$27 waterfall, break-even, three-year forecast | Financial model and forecast |
+> | 11 | Ask and wrap-up: C$75,000 as 12 months of runway to a seed round, a runway bar, use of funds, what this room can give, close and contact | Ask |
 >
-> The notes tabs read **5 min** (the script, about 666 words, 4:50 on the timer's per-slide targets) and **Notes** (delivery notes and the answers to have ready for Q&A). There are no backup slides: Q&A answers live in each slide's notes. Interviewees aren't named on screen. Keys 1–9 and 0 jump to slides 1–10. `/?print` gives a 10-page PDF with sources on every page.
+> The notes tabs read **5 min** (the script, about 620 words, 4:39 on the timer's per-slide targets) and **Notes** (delivery notes and answers to have ready for Q&A). No backup slides. Interviewees aren't named on screen. Keys 1–9 and 0 jump to slides 1–10; End goes to slide 11. `/?print` gives an 11-page PDF with sources on every page.
 >
 > **Before the pitch:**
-> 1. Add three screenshots of the live pilot to `public/images/` (landscape; mask names and documents): the sign-up form, the screening page with the match, a completed ID check. Set them as `shot` on steps 1–3 of slide 5 in `src/data/startupData.js`; they replace the icon tiles.
-> 2. Update the three sign-up numbers on slide 10 (`where.numbers`) and the matching sentence in its script if they move.
-> 3. Run `npm run build && npm run check`.
+> 1. App screens on slide 5: export three phone screens from Figma (app UI v2) as PNG to `public/images/` and set `app.items[].src` on the solution slide in `src/data/startupData.js`. When all three are set they replace the illustration.
+> 2. Pilot screenshots on slide 9 (optional): set `shot` on a step; it replaces that step's icon tile.
+> 3. Update slide 10's traction numbers from the dashboard the night before, and the matching sentence in its script.
+> 4. Run `npm run build && npm run check`.
 
 Web presentation for the Shadow Institute Gate 1 pitch (7 October 2026) and 20-minute investor meetings. 10 core slides plus 7 backups (A1–A7), built with React and Vite and deployed on Netlify.
 

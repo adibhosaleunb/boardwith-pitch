@@ -5,6 +5,7 @@ import Headline from '../components/Headline.jsx';
 import Sources from '../components/Sources.jsx';
 import StoryImage from '../components/StoryImage.jsx';
 import ProofPanel, { proofReady } from './ProofPanel.jsx';
+import AppPanel, { appReady } from './AppPanel.jsx';
 import typo from '../styles/type.module.css';
 import s from './Split.module.css';
 
@@ -13,7 +14,9 @@ const ICONS = { plane: Plane, shield: ShieldCheck, companion: HeartHandshake, ho
 export default function Solution({ slide, active }) {
   return (
     <Slide slide={slide} active={active}>
-      {proofReady(slide.proof) ? (
+      {appReady(slide.app) ? (
+        <AppPanel app={slide.app} />
+      ) : proofReady(slide.proof) ? (
         <ProofPanel proof={slide.proof} />
       ) : (
         <StoryImage image={images.solution} active={active} />
