@@ -2,11 +2,12 @@
 //
 // Branch cs6971-final-pitch (1 December 2026): the CS 3971/6971 final pitch,
 // 7 or 9 December 2026. Five minutes, eleven slides, then Q&A. Built from
-// final-pitch and set in the order of the last slide of the course's
-// "How to pitch" deck (Dominic Blakely, 30 November 2026): introduction,
-// hook, problem, research, solution, market, competition, team, road map,
-// finance / traction, ask / wrap-up. Traction is the dashboard on
-// 1 December 2026. Each slide answers a line of the course rubric (README).
+// final-pitch and ordered to the course's "How to pitch" structure
+// (Dominic Blakely, 30 November 2026): introduction and hook, problem,
+// research, solution, prototype, market, competition, team, finance, road
+// map, traction and the ask, then a closing slide (logo, taglines, contact).
+// Traction is the Boardwith dashboard on 1 December 2026; Mitacs Accelerate
+// was approved that day. Each slide answers a line of the rubric (README).
 // `notes.five` and `timing.five` hold the live script (5:00 on the timer);
 // `twenty` holds delivery notes and answers to have ready for Q&A.
 // Interviewees are not named on screen: consent for public use of their
@@ -74,7 +75,7 @@ export const images = {
 };
 
 export const slides = [
-  // ─── 1 Introduction ─────────────────────────────────────────────────
+  // ─── 1 Introduction and hook ────────────────────────────────────────
   {
     id: 'cover',
     number: 1,
@@ -83,46 +84,21 @@ export const slides = [
     theme: 'teal',
     headline: 'The gates change. The face doesn’t.',
     sub: 'Checked travel companions on the same flights, for anyone who shouldn’t fly alone. Starting between Canada and India.',
-    timing: { five: 10, twenty: 10 },
+    timing: { five: 36, twenty: 36 },
     notes: {
-      five: '“Hi, I’m Aditya Bhosale, founder of Boardwith. We match people flying alone with a checked companion on the same flights.”',
+      five: '“Four flights. Three connections. My mother’s first time flying alone: Fredericton, Toronto, Dubai, Delhi, and home to Indore. I couldn’t go with her. I searched Facebook and WhatsApp groups for someone on her route. Nobody. I watched her through the glass at Fredericton airport, and then I couldn’t reach her. In Dubai, a stranger walked her to the right terminal. She got lucky. I’m Aditya Bhosale, founder of Boardwith. We replace that luck with a checked companion on the same flights.”',
       twenty: [
-        'The course asks a title slide for name and logo, the sector (travel companions) and how to reach you. All three are on screen.',
-        'Hard stop at 5:00. The script runs about 4:40; rehearse to 4:30 so a pause doesn’t cost you the close.',
+        'The hook is the story (the course’s third kind of hook: the problem itself). Open cold, before your name. Slow down on “Nobody.” and “She got lucky.”',
+        'The slide carries what the course asks of a title slide: name and logo, the sector (travel companions), and how to reach you.',
+        'Hard stop at 5:00. The script runs about 4:50; rehearse to 4:40 so a pause doesn’t cost you the close on slide 11.',
       ],
     },
   },
 
-  // ─── 2 Hook ─────────────────────────────────────────────────────────
-  {
-    id: 'hook',
-    number: 2,
-    title: 'Hook',
-    layout: 'L3',
-    headline: 'Four flights, three connections, and no one beside her.',
-    sub: 'My mother’s first time flying alone',
-    stops: [
-      { code: 'YFC', city: 'Fredericton', note: 'I watched her through the glass. Then I couldn’t reach her.' },
-      { code: 'YYZ', city: 'Toronto', note: 'Alone through the connection.' },
-      { code: 'DXB', city: 'Dubai', note: 'A stranger walked her to the right terminal.', hot: true },
-      { code: 'DEL', city: 'Delhi', note: 'Alone through the connection.' },
-      { code: 'IDR', city: 'Indore', note: 'Home.' },
-    ],
-    line: 'She got lucky. Every parent flying alone is counting on the same luck.',
-    timing: { five: 32, twenty: 32 },
-    notes: {
-      five: '“Four flights. Three connections. My mother’s first time flying alone: Fredericton, Toronto, Dubai, Delhi, and home to Indore. I couldn’t go with her, and I found no one on her route in any Facebook or WhatsApp group. I watched her through the glass at Fredericton airport, and then I couldn’t reach her. In Dubai, a stranger walked her to the right terminal. She got lucky. Every parent flying alone is counting on the same luck.”',
-      twenty: [
-        'The hook is the story (the course’s third kind of hook: the problem itself). Slow down on “She got lucky.”',
-        'Dubai is the slide’s one orange point: point to it when you say “a stranger”.',
-      ],
-    },
-  },
-
-  // ─── 3 Problem ──────────────────────────────────────────────────────
+  // ─── 2 Problem ──────────────────────────────────────────────────────
   {
     id: 'problem',
-    number: 3,
+    number: 2,
     title: 'The problem',
     layout: 'L3',
     headline: 'Airline help stops at each gate. No one stays with them on the flight or through the layover.',
@@ -146,9 +122,9 @@ export const slides = [
       'Interviews, September 2026 (6 conversations, in person and by phone).',
       'Onmanorama, 21 September 2026; Gulf News, 18 November 2025; DGCA revised CAR, via Devdiscourse, 31 October 2025.',
     ],
-    timing: { five: 28, twenty: 28 },
+    timing: { five: 32, twenty: 32 },
     notes: {
-      five: '“Airline help stops at each gate. No one stays with them on the flight or through the layover. One son couldn’t reach his mother for 45 minutes after she missed her Toronto connection. A 67-year-old traveller booked a wheelchair and was still alone for half an hour. Over 30% of passengers on India–US flights ask for a wheelchair, and India now lets airlines charge those who don’t need one.”',
+      five: '“Airline help stops at each gate. No one stays with them on the flight or through the layover. One son couldn’t reach his mother for 45 minutes after she missed her Toronto connection. A 67-year-old traveller booked a wheelchair and was still alone for half an hour. So families book wheelchairs for parents who can walk: over 30% of passengers on India–US flights ask for one, and India now lets airlines charge for it.”',
       twenty: [
         'Rubric: problem and pain points, justified with data. Who feels it (families and the traveller), what they do now (wheelchair bookings, groups, a second ticket) and why it’s worth solving (hours out of contact).',
         'Never present the wheelchair point as a criticism of people who use one. People who need a wheelchair still get it free, as they should.',
@@ -157,10 +133,10 @@ export const slides = [
     },
   },
 
-  // ─── 4 Research ─────────────────────────────────────────────────────
+  // ─── 3 Research ─────────────────────────────────────────────────────
   {
     id: 'research',
-    number: 4,
+    number: 3,
     title: 'Research',
     layout: 'L4',
     headline: '401 survey responses and six interviews shaped what we built.',
@@ -190,9 +166,9 @@ export const slides = [
       'Survey of 401 respondents, April–May 2026 (LinkedIn, UNB groups, community groups and in person); 58% is of the 98 respondents who arrange travel for others.',
       'Six interviews, September 2026, and 50+ conversations at Fredericton airport and by phone.',
     ],
-    timing: { five: 25, twenty: 25 },
+    timing: { five: 27, twenty: 27 },
     notes: {
-      five: '“We surveyed 401 people and interviewed six. 59% found trustworthy help hard to find. 77% said verified identity is what makes them trust a co-passenger. 58% of people who arrange travel for others would use us. And we were wrong about age: the need follows being alone and new to flying.”',
+      five: '“We surveyed 401 people and interviewed six families and travellers. 59% found trustworthy help hard to find. 77% said verified identity is what makes them trust a co-passenger. And 58% of people who arrange travel for others would use us. We were wrong about age: the need follows being alone and new to flying. So we start with parents flying alone for the first time.”',
       twenty: [
         'Rubric: problem justified with data, and market viability. Say the numbers, then what changed because of them.',
         'If asked about the sample: five of six interviews came through my own network, and the survey went through our channels. That’s why the pilot asks for a refundable deposit at the full fare: a friendly sample can’t fake a payment.',
@@ -201,10 +177,10 @@ export const slides = [
     },
   },
 
-  // ─── 5 Solution and value proposition ───────────────────────────────
+  // ─── 4 Solution and value proposition ───────────────────────────────
   {
     id: 'solution',
-    number: 5,
+    number: 4,
     title: 'Solution and value proposition',
     layout: 'L2',
     headline: 'One checked companion on the same flights, the whole way.',
@@ -228,14 +204,47 @@ export const slides = [
     },
     proof: { title: 'The pilot, live', items: [] },
     sources: ['Interviews, September 2026. Stripe Identity; Certn. Boardwith Terms v1.1 (draft).'],
-    timing: { five: 26, twenty: 26 },
+    timing: { five: 27, twenty: 27 },
     notes: {
-      five: '“So Boardwith gives that traveller one companion, on the same flights, the whole way. A companion, not a caregiver: often a student already flying home. Both sides pass an ID check, the companion passes a criminal record check, and we hold the family’s payment until the traveller lands. Peace of mind, without a second ticket.”',
+      five: '“Boardwith gives that traveller one companion, on the same flights, the whole way. A companion, not a caregiver: often a student already flying home. Both sides pass an ID check, and the companion passes a criminal record check. The family pays up front, and we hold the money until the traveller lands. That’s our value: peace of mind, without a second ticket.”',
       twenty: [
         'Rubric: value proposition. The sub line is the value proposition; say it word for word.',
         'If asked “why pay when airline help exists?”: airline help depends on screening, and it hands a parent over airport by airport. “No one person knew her whole journey.” Every pilot traveller who qualifies still books it; we work alongside it.',
-        'Not built yet, so not claimed as live: in-app trip chat, masked calls and booking-reference (PNR) trip checks. The pilot matches by hand.',
+        'Not claimed here because not built yet: in-app trip chat, masked calls and booking-reference (PNR) trip checks. The pilot matches by hand.',
         'The police clearance check is gone (13 November). Required checks: ID for both sides, and a criminal record check for the companion.',
+      ],
+    },
+  },
+
+  // ─── 5 Prototype and progress ───────────────────────────────────────
+  {
+    id: 'prototype',
+    number: 5,
+    title: 'Prototype',
+    layout: 'L3',
+    headline: 'The pilot runs today, end to end, on our own stack.',
+    // To show real screenshots, put three images in public/images/ and set
+    // `shot` on the first three steps (landscape, names and documents masked).
+    steps: [
+      { icon: 'signup', title: 'Sign-up', detail: 'Families and companions sign up at boardwith.com', status: 'Live since 27 Oct', shot: '' },
+      { icon: 'id', title: 'ID and selfie check', detail: 'Stripe Identity, for both sides; Certn record check for companions', status: 'Live', shot: '' },
+      { icon: 'match', title: 'Screening and matching', detail: 'Our team console screens sign-ups and matches whole journeys', status: 'Live: first match made', shot: '' },
+      { icon: 'deposit', title: 'Deposit held', detail: 'Refundable, held until the traveller lands', status: 'Built; opens after legal review', shot: '' },
+    ],
+    loop: [
+      { title: 'Tests', text: '22 sign-ups in 30 days and 16 routes gave 1 match. Trip one runs end to end on JHSC prototype funding.' },
+      { title: 'Insights', text: 'Families say yes to the fare. Our own legal review is what keeps deposits closed.' },
+      { title: 'Next', text: 'A mobile app (React Native): matching, checks, payment and trip chat in one flow.' },
+    ],
+    sources: ['Boardwith pilot and dashboard, 27 October–1 December 2026. JHSC Accelerator Prototype Funding, November 2026.'],
+    timing: { five: 29, twenty: 29 },
+    notes: {
+      five: '“This isn’t a concept. Our pilot went live on October 27th. Families and companions sign up at boardwith.com, Stripe Identity checks their IDs, and our team console screens and matches them. The deposit payment is built and opens after our legal review. Twenty-two sign-ups in the last month gave us our first match. Prototype funding now pays for that first trip end to end, and the mobile app comes next.”',
+      twenty: [
+        'Rubric: prototype quality, understandable and well explained. The course’s order on this slide: progress (the four steps), tests, insights, vision.',
+        'Built by: the sign-up API, Stripe Identity and the deposit by Adarsh; the team console by Aditya. Trip chat and masked calls are not built yet: say “next”, never “live”.',
+        'The prototype-funded test: one hand-matched trip on our own stack, plus three companions through full verification, logging cost, turnaround and team-hours. We report on 8 January.',
+        'Stronger with real screenshots: add three (sign-up form, screening page with names masked, a completed ID check with the document masked) and set `shot` on steps 1–3.',
       ],
     },
   },
@@ -281,7 +290,7 @@ export const slides = [
     ],
     timing: { five: 24, twenty: 24 },
     notes: {
-      five: '“Our total market is about 595,000 first-time solo journeys a year between India and Canada and India and the US: up to 193 million dollars. We serve India–Canada first: 183,000 journeys, 41 to 59 million. By year three we plan to win 20,160 journeys, about 6 million dollars in bookings.”',
+      five: '“Our total addressable market is about 595,000 first-time solo journeys a year between India and Canada and India and the US: up to 193 million dollars. We serve India–Canada first: 183,000 journeys, 41 to 59 million dollars. By year three we plan to win 20,160 journeys, about 6 million dollars in bookings.”',
       twenty: [
         'Rubric: target market and viability, with data. Start broad, define the serviceable segment, then justify the obtainable share (the course’s order).',
         'The hardest question: “SOM is 11% of SAM by year 3. Isn’t that aggressive?” Answer: it’s 17.5% of parent journeys and about 5% of student journeys; matching is by flight, so each new city adds travellers to the same routes; adding India–US brings the share needed to about 3.4%.',
@@ -318,7 +327,7 @@ export const slides = [
     sources: ['Company websites reviewed September 2026: MatchMyFlight (matching site), ALLWAYS at Toronto Pearson (airport escort). DGCA revised CAR on wheelchair services, 31 October 2025. Interviews, September 2026.'],
     timing: { five: 22, twenty: 22 },
     notes: {
-      five: '“Families have options, and each one helps. Airline help depends on screening, and it changes hands at every gate. Flying along costs a second ticket. Matching sites and community groups don’t check anyone. Boardwith is the only option that is checked, stays through every connection, and needs no second ticket.”',
+      five: '“Families have options, and they all help. Airline help depends on screening, and it changes hands at every gate. Flying along costs a second ticket. Matching sites and community groups don’t check anyone. Boardwith is the only option that is checked, stays through every connection, and doesn’t need a second ticket.”',
       twenty: [
         'Rubric: benefit, competitive advantage and differentiation. Name each option’s strength before its gap; the course says never put competitors down.',
         'Airline help “based on screening”: since October 2025, India’s regulator lets airlines charge for wheelchair help when a passenger has no disability or reduced mobility, so whether it’s free depends on that check.',
@@ -338,71 +347,25 @@ export const slides = [
     supportTitle: 'Supported by',
     support: 'Mitacs Accelerate (approved), with Dr. Kenneth Kent, UNB · Energia Ventures (incubator) · JHSC Ventures Summer Institute · Chris Ramsey, mentor',
     sources: ['Team members’ professional histories. Mitacs Accelerate internship, approved 1 December 2026.'],
-    timing: { five: 22, twenty: 22 },
+    timing: { five: 24, twenty: 24 },
     notes: {
-      five: '“Why us? I lived this twice, and I built identity verification at Copart. Adarsh, our CTO, is a software architect at Tavant and built our sign-up, ID check and payments. Shivani runs companion recruitment and support. And as of today, Mitacs has approved my internship, so I can work on Boardwith full-time.”',
+      five: '“Why us? I lived this twice, and I built identity verification at Copart. Adarsh, our CTO, is a software architect at Tavant and built our sign-up, ID check and payments. Shivani runs companion recruitment and support. And today, Mitacs approved my internship, so I can work on Boardwith full-time.”',
       twenty: [
         'Rubric: team clearly presented, values aligned with the problem. Each person’s first line ties them to trust: lived it, checks it, supports it.',
-        'Mitacs: approved on 1 December 2026, with Dr. Kenneth Kent (UNB) as academic supervisor. Our C$7,500 share comes from the raise; the internship award is C$15,000.',
+        'Mitacs Accelerate: approved on 1 December 2026, with Dr. Kenneth Kent (UNB) as academic supervisor. Our C$7,500 share comes from the raise; the internship award is C$15,000. We’re also incubated at Energia Ventures.',
         'If asked about time: Adarsh and Shivani give 15–20 hours a week each. The founders’ split and vesting are agreed and get signed before the SAFE closes.',
       ],
     },
   },
 
-  // ─── 9 Road map ─────────────────────────────────────────────────────
+  // ─── 9 Financial model ──────────────────────────────────────────────
   {
-    id: 'roadmap',
+    id: 'trip-money',
     number: 9,
-    title: 'Road map',
-    layout: 'L3',
-    headline: 'The pilot runs today. Here’s what comes next, and when.',
-    // To show real screenshots, put images in public/images/ and set `shot`
-    // on a step (landscape, names and documents masked).
-    steps: [
-      { icon: 'signup', title: 'Sign-up', detail: 'Families and companions sign up at boardwith.com', status: 'Live since 27 Oct', shot: '' },
-      { icon: 'id', title: 'ID and selfie check', detail: 'Stripe Identity for both sides; Certn for companions', status: 'Live', shot: '' },
-      { icon: 'match', title: 'Screening and matching', detail: 'Our team console screens sign-ups and matches journeys', status: 'Live: first match made', shot: '' },
-      { icon: 'deposit', title: 'Deposit held', detail: 'Refundable, held until the traveller lands', status: 'Built; opens after legal review', shot: '' },
-    ],
-    milestones: [
-      { when: 'Apr–May', what: '401 people surveyed', done: true },
-      { when: 'Oct 27', what: 'Pilot site live', done: true },
-      { when: 'Nov', what: 'ID checks live, first match, C$390 JHSC funding', done: true },
-      { when: 'Dec 1', what: 'Mitacs internship approved', done: true },
-      { when: 'Jan 8', what: 'Real cost of one trip reported' },
-      { when: 'Month 6', what: '10 paid, insured pilot trips' },
-      { when: 'Month 12', what: '31 journeys a month; seed round' },
-    ],
-    sources: ['Boardwith pilot, 27 October–1 December 2026. JHSC Accelerator Prototype Funding, November 2026. Months count from the close of this round.'],
-    timing: { five: 27, twenty: 27 },
-    notes: {
-      five: '“The pilot is live. Families and companions sign up on our site, Stripe Identity checks their IDs, our team console screens and matches them, and the deposit is built. Next: on January 8th we report what one trip really costs. Then paid, insured pilot trips: ten by month six, and 31 journeys a month by month twelve.”',
-      twenty: [
-        'Rubric: prototype quality, and the course’s measurable road map: what’s done, what’s next, with dates and metrics.',
-        'Built by: the sign-up API, Stripe Identity and the deposit by Adarsh; the team console by Aditya. Trip chat and masked calls are not built yet: say “next”, never “live”.',
-        'The prototype-funded test: one hand-matched trip on our own stack, plus three companions through full verification, logging cost, turnaround and team-hours. We report on 8 January.',
-        'If asked “has anyone paid?”: no. Families who heard the fare mostly said yes; deposits open once a New Brunswick lawyer reviews our Terms, and no paid trip runs without insurance.',
-      ],
-    },
-  },
-
-  // ─── 10 Finance and traction ────────────────────────────────────────
-  {
-    id: 'finance',
-    number: 10,
-    title: 'Finance and traction',
+    title: 'Financial model',
     layout: 'L4',
-    headline: 'Sign-ups are growing, and each trip keeps about C$27.',
-    traction: {
-      title: 'Traction, 1 December',
-      numbers: [
-        { value: '17', label: 'travellers on the waitlist' },
-        { value: '5', label: 'companions, 2 trips each a year expected' },
-        { value: '16', label: 'routes so far' },
-        { value: '1', label: 'match so far' },
-        { value: '22', label: 'sign-ups in 30 days, 9 in the last 7' },
-      ],
-    },
+    headline: 'We keep C$75 a trip: about C$27 after card fees and checks.',
+    sub: 'One trip, Delhi to Toronto to Fredericton. Not counted yet: insurance (quotes requested) and our own time.',
     waterfall: {
       steps: [
         { key: 'pays', label: 'Family pays', value: 275, display: 'C$275', kind: 'total' },
@@ -414,7 +377,8 @@ export const slides = [
       ],
     },
     under: '**Break-even:** about 229 trips a month cover C$6,250 a month of costs at C$27 a trip, or 114 if companions fly 4 times a year. Our plan passes that pace in year 2.',
-    lever: { value: '≈ C$55', label: 'a trip, if a companion flies 4 times a year', tag: { kind: 'assumption' } },
+    leversTitle: 'What makes it bigger',
+    levers: [{ value: '≈ C$55', label: 'a trip, if a companion flies 4 times a year', tag: { kind: 'assumption' } }],
     projection: {
       title: 'Three-year forecast',
       tag: { kind: 'projection' },
@@ -426,66 +390,88 @@ export const slides = [
       columns: { journeys: 'journeys', revenue: 'at C$75 kept' },
     },
     sources: [
-      'Boardwith dashboard, 1 December 2026. Stripe 2.9% + C$0.30; Certn + OneID record check; Stripe Identity US$1.50 per check; HST included. Costs: C$75,000 over 12 months.',
+      'Stripe card fee 2.9% + C$0.30. Certn record check C$24.99 + OneID C$4.99, and two Stripe Identity checks at US$1.50 each (C$1.41 per US$), all with 15% HST. Costs: the C$75,000 plan over 12 months (C$6,250 a month). Plan: Go-to-Market and Execution Outline, 5 October 2026.',
     ],
     timing: { five: 33, twenty: 33 },
     notes: {
-      five: '“And it’s moving: 17 travellers on the waitlist, 5 companions and 16 routes, with 22 sign-ups in the last 30 days, 9 of them in the last week. On one trip, the family pays 275 dollars, the companion earns 200, and after fees and checks we keep about 27, or about 55 when a companion flies four times a year. We break even at about 229 trips a month, a pace our plan passes in year two.”',
+      five: '“Here’s one trip. The family pays 275 dollars, the companion earns 200, and after card fees and checks we keep about 27. That’s the floor, because it charges every check to the companion’s first trip. When a companion flies four times a year, we keep about 55. At 27 dollars a trip we break even at about 229 trips a month, and our plan passes that pace in year two. Insurance and our own time aren’t in that 27 yet; our first trip measures both.”',
       twenty: [
-        'Rubric: basic financial model and forecast. The course asks for costs, revenue streams and the path to break-even: the waterfall is the costs, C$75 a journey is the revenue, the line under it is break-even.',
-        'Traction is from the dashboard, 1 December. Sign-ups: 15 direct, 6 through our network, 1 from Facebook. Travel dates: 12 in December, 5 in January, 1 each in March and April, 3 already past.',
-        'The break-even assumes costs stay at C$6,250 a month (the raise over 12 months), with no salaries. Say so if asked. Insurance and our own time per trip aren’t in the C$27 yet; our first trip measures both.',
-        'If asked “C$27 is thin”: the floor charges every check to the first trip. Companions expect 2 trips a year today (dashboard). Levers: trips per companion (≈ C$55 at four a year), price (each extra C$25 adds about C$24 kept), add-ons later.',
+        'Rubric: basic financial model and forecast. The course asks for cost structure, revenue streams and the path to break-even: the waterfall is the costs, C$75 a journey is the revenue, the line under it is break-even.',
+        'The break-even assumes costs stay at C$6,250 a month (the raise over 12 months), with no salaries. Say so if asked; salaries and support aren’t modelled yet.',
+        'If asked “C$27 is thin”: the floor charges every check to the first trip. Levers: trips per companion (≈ C$55 at four a year), price (each extra C$25 adds about C$24 kept), and add-ons later.',
         'The working: C$275 − C$200 − C$8.28 − C$34.48 − C$4.86 = C$27.38. Break-even: C$6,250 ÷ C$27.38 = 229; ÷ C$55.07 = 114. Year 2 runs at 231 journeys a month.',
+        'Every price signal is stated, not paid: buyers offered C$150–400 in interviews; none has paid yet.',
+        'Companions on the dashboard expect 2 trips each a year: that’s the C$27 floor. Four a year is the ≈ C$55 lever.',
       ],
     },
   },
 
-  // ─── 11 Ask and wrap-up ─────────────────────────────────────────────
+  // ─── 10 Road map, traction and ask ──────────────────────────────────
   {
-    id: 'close',
-    number: 11,
-    title: 'Ask and wrap-up',
+    id: 'ask',
+    number: 10,
+    title: 'Road map, traction and ask',
     layout: 'L1',
     theme: 'teal',
     headline: 'C$75,000 gives us 12 months of runway to our seed round.',
-    seed: {
-      title: 'What the seed round will see',
-      items: [
-        'Paid, insured trips running',
-        '10 pilot trips done: match rate, price, safety',
-        'The real cost of a trip, our time included',
-        'The app live, replacing hand-matching',
-        '31 journeys a month in Atlantic Canada',
+    where: {
+      title: 'Traction and road map',
+      numbers: [
+        { value: '17', label: 'travellers on the waitlist' },
+        { value: '5', label: 'companions' },
+        { value: '1', label: 'match so far' },
+        { value: '22', label: 'sign-ups in 30 days' },
+      ],
+      road: [
+        { when: 'Oct 27', what: 'Pilot site live at boardwith.com', done: true },
+        { when: 'Nov', what: 'ID checks live, first match, C$390 JHSC funding', done: true },
+        { when: 'Dec 1', what: 'Mitacs internship approved', done: true },
+        { when: 'Jan 8', what: 'We report what one trip really costs' },
+        { when: 'Month 6', what: '10 pilot trips: match rate, price, safety' },
+        { when: 'Month 12', what: '31 journeys a month; seed round' },
       ],
     },
     ask: {
       title: 'The ask',
       value: 'C$75,000',
       instrument: 'Pre-seed SAFE, C$1.5M cap',
-      fundsTitle: 'What it pays for, over 12 months',
-      funds: [
-        { label: 'App and infrastructure', value: 'C$25,000' },
-        { label: 'Checks and companion support', value: 'C$20,000' },
-        { label: 'Marketing and outreach', value: 'C$12,500' },
-        { label: 'Insurance and legal', value: 'C$10,000' },
-        { label: 'Our Mitacs share (approved)', value: 'C$7,500' },
-      ],
+      roomTitle: 'What it pays for, over 12 months',
+      room: ['The app and infrastructure', 'Checks and support for paid, insured trips', 'Outreach to 31 journeys a month', 'Our share of the approved Mitacs internship'],
       helpTitle: 'From this room',
       help: 'Introductions to angel investors, an insurance broker and a New Brunswick lawyer.',
     },
-    close: 'With Boardwith, you can match right, so you travel light.',
     sources: [
-      'Use of funds proposed 30 September 2026 for twelve months (C$6,250 a month). Mitacs Accelerate internship approved 1 December 2026: our C$7,500 share unlocks a C$15,000 award.',
+      'Boardwith dashboard, 1 December 2026 (9 of the 22 sign-ups came in the last 7 days). JHSC Accelerator Prototype Funding, November 2026. Mitacs Accelerate, approved 1 December 2026. Use of funds proposed 30 September 2026: C$75,000 over twelve months.',
     ],
     timing: { five: 30, twenty: 30 },
     notes: {
-      five: '“We’re raising 75,000 dollars on a SAFE. That’s twelve months of runway to our seed round: the app, checks and support, outreach, and insurance and legal. From this room, we’d value introductions to angel investors, an insurance broker and a New Brunswick lawyer. My mother got lucky. The next parent shouldn’t need luck. With Boardwith, you can match right, so you travel light. Thank you.”',
+      five: '“Seventeen travellers and five companions are on our waitlist, with 22 sign-ups in the last 30 days. We’re raising 75,000 dollars on a SAFE: twelve months of runway to our seed round. It pays for the app, checks and support for paid, insured trips, and outreach to reach 31 journeys a month. From this room, we’d value introductions to angel investors, an insurance broker and a New Brunswick lawyer.”',
       twenty: [
-        'The course: a clear ask (money, plus connections and advice) and an easy follow-up (logo, email and website on screen).',
+        'The course: a measurable road map (dates and metrics) and a clear ask (money, plus connections and advice). The follow-up details are on slide 11.',
+        'Update the numbers the night before from the dashboard: `where.numbers` here, and the same sentence in the script. Don’t round up: “signed up” is not “onboarded”, and a match is not a booked trip.',
         'Runway: C$75,000 over 12 months is C$6,250 a month, with no salaries; the Mitacs award funds the founder’s internship. A seed round takes months to close, so we start raising by month 6, with the pilot’s numbers in hand.',
-        'SAFE: post-money, C$1.5M cap (C$75,000 is 5% at the cap), 20% discount, C$10,000 minimum, so up to seven investors.',
-        'End on the closing line, say thank you, then stop talking and wait for questions.',
+        'If asked “has anyone paid?”: no. Families who heard the fare mostly said yes; deposits open once a New Brunswick lawyer reviews our Terms, and no paid trip runs without insurance.',
+        'Use of funds over twelve months: app and infrastructure C$25,000; verification and companion support C$20,000; marketing and outreach C$12,500; insurance and legal C$10,000; Mitacs share C$7,500 (unlocks the C$15,000 internship award). SAFE: post-money, C$1.5M cap, 20% discount, C$10,000 minimum.',
+      ],
+    },
+  },
+
+  // ─── 11 Close ───────────────────────────────────────────────────────
+  // The course: repeat the company name and logo, give current contact
+  // details, and leave a strong last impression. Leave it up during Q&A.
+  {
+    id: 'close',
+    number: 11,
+    title: 'Close',
+    layout: 'L1',
+    theme: 'teal',
+    headline: 'The gates change. The face doesn’t.',
+    sub: 'With Boardwith, you can match right, so you travel light.',
+    timing: { five: 10, twenty: 10 },
+    notes: {
+      five: '“My mother got lucky. The next parent shouldn’t need luck. With Boardwith, you can match right, so you travel light. Thank you.”',
+      twenty: [
+        'Say thank you, then stop talking and wait for questions. Leave this slide up during Q&A so the contact details stay on screen.',
       ],
     },
   },

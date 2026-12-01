@@ -70,7 +70,7 @@ export default function Compare({ slide, active }) {
           <p className={s.legend}>
             <Minus className={s.some} size={28} strokeWidth={2.5} aria-hidden="true" /> {slide.legend}
           </p>
-          <p className={s.note}>{slide.note}</p>
+          {slide.note ? <p className={s.note}>{slide.note}</p> : null}
         </div>
         <Sources items={slide.sources} className={s.sources} />
       </div>

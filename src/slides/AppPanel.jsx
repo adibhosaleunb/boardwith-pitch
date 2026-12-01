@@ -1,7 +1,7 @@
 import SafeImage from '../components/SafeImage.jsx';
 import s from './AppPanel.module.css';
 
-// Slide 5's right half when three app screens are supplied
+// The solution slide's right half when three app screens are supplied
 // (`slide.app.items[].src`, portrait phone exports from Figma).
 export const appReady = (app) => Boolean(app?.items?.length) && app.items.every((i) => i.src);
 

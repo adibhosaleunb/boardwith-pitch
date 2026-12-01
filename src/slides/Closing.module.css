@@ -1,0 +1,4 @@
+/* Slide 11: the closing line reads as the last words, not a caption. */
+.close {
+  font-weight: 600;
+}

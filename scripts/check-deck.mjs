@@ -139,9 +139,9 @@ async function shoot() {
     await p.evaluate(() => document.fonts.ready);
     for (const s of SLIDES) {
       await p.evaluate((h) => (window.location.hash = h), `#/${s}`);
-      // Slide 5's colour reveal ends 2.1s after entry; shoot it settled.
-      await p.waitForTimeout(w === 1920 ? (s === '5' ? 2600 : 1000) : 300);
-      if (w === 1920 || ['1', '5', '11'].includes(s)) {
+      // Slide 4's colour reveal ends 2.1s after entry; shoot it settled.
+      await p.waitForTimeout(w === 1920 ? (s === '4' ? 2600 : 1000) : 300);
+      if (w === 1920 || ['1', '4', '11'].includes(s)) {
         await p.screenshot({ path: `${OUT}/${w}x${h}-${s}.png` });
       }
       const hScroll = await p.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
