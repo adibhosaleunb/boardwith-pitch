@@ -3,6 +3,7 @@ import Headline from '../components/Headline.jsx';
 import Waterfall from '../components/Waterfall.jsx';
 import { Tag } from '../components/EvidenceTag.jsx';
 import Sources from '../components/Sources.jsx';
+import Rich from '../components/Rich.jsx';
 import typo from '../styles/type.module.css';
 import s from './BusinessModel.module.css';
 
@@ -14,7 +15,11 @@ export default function BusinessModel({ slide, active }) {
       <div className={s.grid}>
         <div>
           <Waterfall {...slide.waterfall} />
-          {slide.under ? <p className={s.under}>{slide.under}</p> : null}
+          {slide.under ? (
+            <p className={s.under}>
+              <Rich text={slide.under} />
+            </p>
+          ) : null}
         </div>
         <div className={`${s.levers} ${slide.leversTitle ? s.titled : ''}`}>
           {slide.leversTitle ? <h3 className={s.leversTitle}>{slide.leversTitle}</h3> : null}

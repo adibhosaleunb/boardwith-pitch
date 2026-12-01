@@ -1,18 +1,25 @@
 # Boardwith investor deck
 
-> **Branch `final-pitch`** (15 November 2026; numbers updated 19 November): the Summer Institute final pitch, Friday 20 November 2026. **5 minutes, 5 slides, no Q&A**, cut from `3min-pitch`. Deployed on Vercel (`vercel.json`); give it its own Vercel project that tracks this branch.
+> **Branch `cs6971-final-pitch`** (1 December 2026): the CS 3971/6971 final pitch, 7 or 9 December 2026. **5 minutes, 10 slides, then Q&A.** Built from `final-pitch` (numbers as of 19 November) and reordered to the course's "How to pitch" structure (Dominic Blakely, 30 November 2026). Deployed on Vercel (`vercel.json`); give it its own Vercel project that tracks this branch.
 >
-> 1. Your story, under the tagline: "The gates change. The face doesn't."
-> 2. The problem: airline help stops at each gate (45 min, 59%, 30%+ wheelchair requests) (unchanged)
-> 3. The solution: one checked companion the whole way; both sides checked (ID and criminal record; the police clearance check is gone); payment held until arrival; on call for every trip; what families try today. The right half shows three screenshots of the live pilot once they're added (below), and the illustration until then
-> 4. One trip's money: the C$275 waterfall down to ≈ C$27 (ID checks at US$1.50 each), then what makes it bigger (≈ C$55 at 4 trips a year) and the three-year plan (372, 2,772 and 20,160 journeys; C$27,900, C$207,900 and C$1.51M at C$75 kept; year 3 is 11% of 183,000), and what the C$27 leaves out
-> 5. Where we are, team and ask: 6 families, 10 companions, 1 route matched; families mostly said yes to the full fare, deposits open after the legal review; listed on the Association of Indo-Canadians (AIC) Fredericton website; C$390 of JHSC prototype funding; milestones (10 pilot trips by month six, 31 journeys a month by month twelve); Energia Ventures and the Mitacs application (submitted); C$75,000 on a SAFE and what it pays for; closing line "With Boardwith, you can match right, so you travel light."
+> | # | Slide (course order) | Rubric line it answers |
+> | --- | --- | --- |
+> | 1 | Introduction and hook: logo, sector, contact; the story is the hook | Organized, professional, enthusiastic |
+> | 2 | Problem: airline help stops at each gate (45 min, 25–30 min, 30%+) | Problem and pain points, justified with data |
+> | 3 | Research: 59%, 77%, 58%; what we heard; what we changed | Problem and market, justified with data |
+> | 4 | Solution and value proposition: "Peace of mind for families, without buying a second ticket." | Value proposition |
+> | 5 | Prototype: sign-up, ID check, screening and matching, deposit, each with its status; tests, insights, next | Prototype / proof of concept |
+> | 6 | Market: TAM C$134–193M, SAM C$41–59M, SOM ≈ C$6M bookings in year 3 (circles to scale) | Target market and viability |
+> | 7 | Competition: feature comparison, our column highlighted | Benefit, competitive advantage, differentiation |
+> | 8 | Team: photos, roles, a first line tying each person to the problem; who supports us | Team, values aligned with the problem |
+> | 9 | Financial model: the C$275 → ≈ C$27 waterfall, break-even (≈ 229 trips a month), three-year forecast | Basic financial model and forecast |
+> | 10 | Road map, traction and ask: 6 / 10 / 1, dated milestones, C$75,000 SAFE, what this room can give, close and contact | Ask and wrap-up |
 >
-> There are no backups on this branch, because there is no Q&A to open them in. `/?print` gives a 5-page PDF, each page with the flight path and the plane at that slide (1 to 5). The notes tabs read **5 min** (the script, about 670 words, 4:53 on the timer's per-slide targets against a 5:00 countdown) and **Notes** (delivery notes and answers to have ready afterwards). Keys 1–5 jump to the slides; End goes to slide 5. Slide 4 reuses the Gate 1 `BusinessModel` layout. The other Gate 1 and 3-minute components stay in the repo so the branches merge cleanly. The rest of this README describes the 10-slide Gate 1 deck.
+> The notes tabs read **5 min** (the script, about 666 words, 4:50 on the timer's per-slide targets) and **Notes** (delivery notes and the answers to have ready for Q&A). There are no backup slides: Q&A answers live in each slide's notes. Interviewees aren't named on screen. Keys 1–9 and 0 jump to slides 1–10. `/?print` gives a 10-page PDF with sources on every page.
 >
-> **Before Friday:**
-> 1. Add three screenshots of the live pilot to `public/images/` (PNG or WebP, landscape): the family sign-up form, the screening page with the Toronto → Ahmedabad match (mask names), and a completed Stripe Identity check (mask the document). Set their paths in slide 3's `proof.items[].src` in `src/data/startupData.js`.
-> 2. Update the three sign-up numbers on slide 5 (`where.numbers`) and the matching sentence in slide 5's script if they move.
+> **Before the pitch:**
+> 1. Add three screenshots of the live pilot to `public/images/` (landscape; mask names and documents): the sign-up form, the screening page with the match, a completed ID check. Set them as `shot` on steps 1–3 of slide 5 in `src/data/startupData.js`; they replace the icon tiles.
+> 2. Update the three sign-up numbers on slide 10 (`where.numbers`) and the matching sentence in its script if they move.
 > 3. Run `npm run build && npm run check`.
 
 Web presentation for the Shadow Institute Gate 1 pitch (7 October 2026) and 20-minute investor meetings. 10 core slides plus 7 backups (A1–A7), built with React and Vite and deployed on Netlify.

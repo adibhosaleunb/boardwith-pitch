@@ -1,0 +1,176 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.table {
+  width: 1680px;
+  margin-top: 36px;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  font-family: var(--font-text);
+}
+
+.table col:first-child,
+.corner {
+  width: 430px;
+}
+
+.table th,
+.table td {
+  padding: 16px 14px;
+  vertical-align: middle;
+  text-align: center;
+  border-bottom: 1px solid var(--bw-grey-300);
+}
+
+.optHead,
+.usHead {
+  font-size: 28px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: var(--bw-teal-900);
+  text-wrap: balance;
+}
+
+.usHead {
+  background: var(--bw-teal-700);
+  color: var(--bw-paper);
+  border-radius: 16px 16px 0 0;
+  border-bottom-color: var(--bw-teal-700);
+}
+
+.feature {
+  text-align: left !important;
+  padding-left: 0 !important;
+  font-size: 32px;
+  line-height: 1.25;
+  font-weight: 500;
+  color: var(--bw-teal-900);
+}
+
+.table td {
+  height: 84px;
+}
+
+.us {
+  background: var(--bw-mist);
+}
+
+.usLast {
+  border-radius: 0 0 16px 16px;
+  border-bottom-color: transparent;
+}
+
+.table td svg {
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.yes {
+  color: var(--bw-teal-700);
+}
+
+.no,
+.some {
+  color: var(--bw-grey-600);
+}
+
+.costRow td {
+  font-size: 28px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: var(--bw-teal-900);
+  text-wrap: balance;
+}
+
+.costRow th,
+.costRow td {
+  border-bottom: 0;
+}
+
+.foot {
+  display: flex;
+  align-items: baseline;
+  gap: 48px;
+  margin-top: 22px;
+}
+
+.legend {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-text);
+  font-size: 24px;
+  color: var(--bw-grey-600);
+}
+
+.note {
+  font-family: var(--font-text);
+  font-size: 30px;
+  line-height: 1.3;
+  color: var(--bw-teal-700);
+  font-weight: 600;
+  text-wrap: pretty;
+}
+
+.sources {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+:global(.is-reading) .wrap {
+  height: auto;
+}
+
+:global(.is-reading) .table {
+  width: 100%;
+  margin-top: 20px;
+  table-layout: auto;
+}
+
+:global(.is-reading) .corner {
+  width: auto;
+}
+
+:global(.is-reading) .table th,
+:global(.is-reading) .table td {
+  padding: 6px 3px;
+  height: auto;
+}
+
+:global(.is-reading) .optHead,
+:global(.is-reading) .usHead,
+:global(.is-reading) .costRow td {
+  font-size: 10px;
+}
+
+:global(.is-reading) .feature {
+  font-size: 12px;
+}
+
+:global(.is-reading) .table td svg {
+  width: 16px;
+  height: 16px;
+}
+
+:global(.is-reading) .foot {
+  display: block;
+  margin-top: 12px;
+}
+
+:global(.is-reading) .legend {
+  font-size: 13px;
+}
+
+:global(.is-reading) .note {
+  margin-top: 8px;
+  font-size: clamp(15px, 4.2vw, 18px);
+}
+
+:global(.is-reading) .sources {
+  padding-top: 20px;
+}

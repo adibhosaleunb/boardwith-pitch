@@ -1,0 +1,187 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 640px 1fr;
+  column-gap: 80px;
+  margin-top: 36px;
+}
+
+.figure {
+  margin: 0;
+}
+
+.figure svg {
+  display: block;
+  width: 640px;
+  height: auto;
+}
+
+.tam {
+  fill: var(--bw-mist);
+  stroke: var(--bw-grey-300);
+  stroke-width: 2;
+}
+
+.sam {
+  fill: var(--bw-teal-500);
+}
+
+.som {
+  fill: var(--bw-orange-400);
+}
+
+.cLabel {
+  font-family: var(--font-display);
+  font-size: 40px;
+  font-weight: 600;
+  font-stretch: 87.5%;
+  fill: var(--bw-teal-900);
+}
+
+.onTeal {
+  fill: var(--bw-paper);
+}
+
+.small {
+  font-size: 30px;
+}
+
+.scale {
+  margin-top: 4px;
+  text-align: center;
+  font-family: var(--font-text);
+  font-size: 24px;
+  line-height: 1.3;
+  color: var(--bw-grey-600);
+}
+
+.right {
+  display: flex;
+  flex-direction: column;
+}
+
+.rows {
+  display: grid;
+  gap: 36px;
+  margin: 16px 0 0;
+}
+
+.rowHead {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.pill {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 108px;
+  height: 52px;
+  border-radius: 999px;
+  font-family: var(--font-text);
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.pillTam {
+  background: var(--bw-mist);
+  color: var(--bw-teal-900);
+  border: 2px solid var(--bw-grey-300);
+}
+
+.pillSam {
+  background: var(--bw-teal-500);
+  color: var(--bw-paper);
+}
+
+.pillSom {
+  background: var(--bw-orange-400);
+  color: var(--bw-teal-900);
+}
+
+.value {
+  font-family: var(--font-display);
+  font-size: 60px;
+  line-height: 1.05;
+  font-weight: 600;
+  font-stretch: 87.5%;
+  font-variant-numeric: tabular-nums;
+}
+
+.label {
+  margin: 10px 0 0 132px;
+  font-family: var(--font-text);
+  font-size: 30px;
+  line-height: 1.3;
+  text-wrap: pretty;
+}
+
+.who {
+  margin-top: 32px;
+  padding-top: 22px;
+  border-top: 1px solid var(--bw-grey-300);
+  font-family: var(--font-text);
+  font-size: 30px;
+  line-height: 1.3;
+  font-weight: 600;
+  color: var(--bw-teal-700);
+  text-wrap: pretty;
+}
+
+.sources {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+:global(.is-reading) .wrap {
+  height: auto;
+}
+
+:global(.is-reading) .grid {
+  grid-template-columns: 1fr;
+  row-gap: 20px;
+  margin-top: 20px;
+}
+
+:global(.is-reading) .figure svg {
+  width: min(100%, 280px);
+  margin: 0 auto;
+}
+
+:global(.is-reading) .scale {
+  font-size: 13px;
+}
+
+:global(.is-reading) .value {
+  font-size: clamp(24px, 7vw, 32px);
+}
+
+:global(.is-reading) .pill {
+  width: 64px;
+  height: 32px;
+  font-size: 16px;
+}
+
+:global(.is-reading) .rowHead {
+  gap: 12px;
+}
+
+:global(.is-reading) .label {
+  margin-left: 0;
+}
+
+:global(.is-reading) .label,
+:global(.is-reading) .who {
+  font-size: clamp(15px, 4.2vw, 18px);
+}
+
+:global(.is-reading) .sources {
+  padding-top: 20px;
+}
