@@ -9,11 +9,11 @@
 > | 3 | Research: 59%, 77%, 58%; what we heard; what we changed | Problem and market, justified with data |
 > | 4 | Solution and value proposition: "Peace of mind for families, without buying a second ticket." | Value proposition |
 > | 5 | Prototype: sign-up, ID check, screening and matching, deposit, each with its status; tests, insights, next | Prototype / proof of concept |
-> | 6 | Market: TAM C$134–193M, SAM C$41–59M, SOM ≈ C$6M bookings in year 3 (circles to scale) | Target market and viability |
+> | 6 | Market: TAM C$134–193M, SAM C$41–59M, SOM ≈ C$6M bookings in year 3 (circles to scale); year 1, after the pilot: 372 | Target market and viability |
 > | 7 | Competition: feature comparison, our column highlighted; airline help "based on screening" | Benefit, competitive advantage, differentiation |
 > | 8 | Team: photos, roles, a first line tying each person to the problem; Mitacs (approved) and supporters | Team, values aligned with the problem |
-> | 9 | Financial model: the C$275 → ≈ C$27 waterfall, break-even (≈ 229 trips a month), three-year forecast | Basic financial model and forecast |
-> | 10 | Road map, traction and ask: 17 travellers, 5 companions, 1 match, 22 sign-ups in 30 days; dated milestones; C$75,000 as 12 months of runway to a seed round; what this room can give | Ask |
+> | 9 | Financial model: the C$275 → ≈ C$27 waterfall, ≈ C$55 at 4 trips a year, break-even 130–262 trips a month (founder paid), forecast with a pilot row (10 trips) before years 1–3 | Basic financial model and forecast |
+> | 10 | Road map, traction and ask: 17 travellers, 5 companions, 1 match, 22 sign-ups in 30 days; dated milestones; C$100,000 as 12 months of runway to a seed round, use of funds with amounts (founder paid months 5–12; Mitacs pays months 1–4); what this room can give | Ask |
 > | 11 | Close: logo, "The gates change. The face doesn't.", "With Boardwith, you can match right, so you travel light.", contact | Easy follow-up (the course's last step) |
 >
 > The notes tabs read **5 min** (the script, about 680 words, 4:54 on the timer's per-slide targets) and **Notes** (delivery notes and the answers to have ready for Q&A). No backup slides; leave slide 11 up during Q&A. Interviewees aren't named on screen. Keys 1–9 and 0 jump to slides 1–10; End goes to slide 11. `/?print` gives an 11-page PDF with sources on every page.

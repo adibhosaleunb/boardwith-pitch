@@ -47,12 +47,28 @@ export default function Roadmap({ slide, active }) {
           <h3 className={a.colTitle}>{ask.title}</h3>
           <p className={`${a.askValue} ${s.askValue}`}>{ask.value}</p>
           <p className={`${a.instrument} ${s.instrument}`}>{ask.instrument}</p>
-          <h3 className={`${a.colTitle} ${s.subTitle}`}>{ask.roomTitle}</h3>
-          <ul className={`${c.room} ${s.room}`}>
-            {ask.room.map((item) => (
-              <li key={item}>{item}</li>
-            ))}
-          </ul>
+          {ask.funds ? (
+            <>
+              <h3 className={`${a.colTitle} ${s.subTitle}`}>{ask.fundsTitle}</h3>
+              <dl className={s.funds}>
+                {ask.funds.map((f) => (
+                  <div key={f.label}>
+                    <dt>{f.label}</dt>
+                    <dd>{f.value}</dd>
+                  </div>
+                ))}
+              </dl>
+            </>
+          ) : (
+            <>
+              <h3 className={`${a.colTitle} ${s.subTitle}`}>{ask.roomTitle}</h3>
+              <ul className={`${c.room} ${s.room}`}>
+                {ask.room.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+            </>
+          )}
           <h3 className={`${a.colTitle} ${s.subTitle}`}>{ask.helpTitle}</h3>
           <p className={s.help}>{ask.help}</p>
         </section>
