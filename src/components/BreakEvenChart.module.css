@@ -1,0 +1,75 @@
+.svg {
+  display: block;
+  width: 600px;
+  height: auto;
+  overflow: visible;
+}
+
+.base {
+  stroke: var(--bw-grey-300);
+  stroke-width: 2;
+}
+
+.tick {
+  stroke: var(--bw-grey-300);
+  stroke-width: 2;
+}
+
+.seg {
+  font-family: var(--font-text);
+  font-size: 24px;
+  fill: var(--bw-grey-600);
+}
+
+.cost {
+  stroke: var(--bw-grey-600);
+  stroke-width: 2.5;
+  stroke-dasharray: 8 7;
+}
+
+.costLabel {
+  font-family: var(--font-text);
+  font-size: 24px;
+  font-weight: 600;
+  fill: var(--bw-grey-600);
+}
+
+.high,
+.low {
+  fill: none;
+  stroke-width: 5;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+
+.high {
+  stroke: var(--bw-teal-700);
+}
+
+.low {
+  stroke: var(--bw-teal-500);
+}
+
+.endLabel {
+  font-family: var(--font-text);
+  font-size: 24px;
+  font-weight: 600;
+  fill: var(--bw-teal-900);
+}
+
+.dot {
+  fill: var(--bw-paper);
+  stroke: var(--bw-teal-900);
+  stroke-width: 3.5;
+}
+
+.month {
+  font-family: var(--font-display);
+  font-size: 26px;
+  font-weight: 600;
+  fill: var(--bw-teal-900);
+}
+
+:global(.is-reading) .svg {
+  width: 100%;
+}

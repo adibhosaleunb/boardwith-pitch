@@ -4,6 +4,7 @@ import Waterfall from '../components/Waterfall.jsx';
 import { Tag } from '../components/EvidenceTag.jsx';
 import Sources from '../components/Sources.jsx';
 import Rich from '../components/Rich.jsx';
+import BreakEvenChart from '../components/BreakEvenChart.jsx';
 import typo from '../styles/type.module.css';
 import s from './BusinessModel.module.css';
 
@@ -21,9 +22,17 @@ export default function BusinessModel({ slide, active }) {
             </p>
           ) : null}
         </div>
-        <div className={`${s.levers} ${slide.leversTitle ? s.titled : ''}`}>
+        <div className={`${s.levers} ${slide.leversTitle ? s.titled : ''} ${slide.breakEven ? s.withChart : ''}`}>
           {slide.leversTitle ? <h3 className={s.leversTitle}>{slide.leversTitle}</h3> : null}
-          {slide.levers.map((l) => (
+          {slide.breakEven ? (
+            <section className={s.breakEven} aria-label={slide.breakEven.title}>
+              <h3 className={s.projTitle}>
+                {slide.breakEven.title} <Tag tag={slide.breakEven.tag} />
+              </h3>
+              <BreakEvenChart {...slide.breakEven} />
+            </section>
+          ) : null}
+          {(slide.levers ?? []).map((l) => (
             <div key={l.value} className={s.lever}>
               <p className={typo.medNum}>{l.value}</p>
               <p className={s.leverLabel}>

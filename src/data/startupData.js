@@ -368,8 +368,8 @@ export const slides = [
     title: 'Financial model',
     layout: 'L4',
     headline: 'We keep C$75 a trip: about C$27 after card fees and checks.',
-    sub: 'One trip, Delhi to Toronto to Fredericton. Not counted yet: insurance (quotes requested) and our own time.',
     waterfall: {
+      caption: 'One trip: Delhi → Toronto → Fredericton',
       steps: [
         { key: 'pays', label: 'Family pays', value: 275, display: 'C$275', kind: 'total' },
         { key: 'companion', label: 'Companion', value: -200, display: '−C$200', kind: 'companion' },
@@ -379,8 +379,28 @@ export const slides = [
         { key: 'kept', label: 'We keep', value: 27.38, display: '≈ C$27', kind: 'kept' },
       ],
     },
-    under: '**Break-even:** 130–262 trips a month (C$55 to C$27 a trip), with the founder paid. Year 2 runs at 231 a month.',
-    levers: [{ value: '≈ C$55', label: 'a trip, if a companion flies 4 times a year', tag: { kind: 'assumption' } }],
+    under: '**Break-even:** 130–262 trips a month, founder paid: month 22 at C$55 a trip (a companion flying 4 times a year), month 26 at C$27. Insurance and team time are in the running costs, not yet in the C$27.',
+    // Path to break-even: what we keep each month (trips × kept per trip)
+    // against running costs with the founder paid (about C$7,200 a month).
+    // Monthly trips follow the forecast (pilot 10, year 1 372, year 2 2,772),
+    // drawn as a straight-line ramp within each year (assumption).
+    breakEven: {
+      title: 'Path to break-even',
+      tag: { kind: 'projection' },
+      cost: 7167,
+      costLabel: 'Running costs, founder paid',
+      yMax: 23000,
+      trips: [0, 0, 1, 2, 3, 4, 15, 17.9, 20.8, 23.7, 26.6, 29.5, 32.5, 35.4, 38.3, 41.2, 44.1, 47, 60, 91.1, 122.2, 153.3, 184.4, 215.5, 246.5, 277.6, 308.7, 339.8, 370.9, 402],
+      lines: [
+        { k: 55.07, label: 'C$55 a trip', tone: 'high' },
+        { k: 27.38, label: 'C$27 a trip', tone: 'low' },
+      ],
+      segments: [
+        { from: 1, to: 6, label: 'Pilot' },
+        { from: 7, to: 18, label: 'Year 1' },
+        { from: 19, to: 30, label: 'Year 2' },
+      ],
+    },
     projection: {
       title: 'Forecast',
       tag: { kind: 'projection' },
@@ -393,11 +413,11 @@ export const slides = [
       columns: { journeys: 'journeys', revenue: 'at C$75 kept' },
     },
     sources: [
-      'Stripe 2.9% + C$0.30; Certn C$24.99 + OneID C$4.99; Stripe Identity US$1.50 a check; 15% HST. Break-even: running costs after the app is built, about C$7,200 a month with the founder paid. Plan: Go-to-Market and Execution Outline, 5 October 2026.',
+      'Stripe, Certn + OneID, Stripe Identity (US$1.50), 15% HST. Running costs ≈ C$7,200/month, founder paid; ramp straight within each year (assumption).',
     ],
     timing: { five: 33, twenty: 33 },
     notes: {
-      five: '“Here’s one trip. The family pays 275 dollars, the companion earns 200, and after card fees and checks we keep about 27. That’s the floor, because it charges every check to the companion’s first trip. When a companion flies four times a year, we keep about 55. With me paid, we break even at 130 to 262 trips a month, depending on how often companions fly. Year two runs at 231 a month. Insurance isn’t in that 27 yet; our first trip measures it.”',
+      five: '“Here’s one trip. The family pays 275 dollars, the companion earns 200, and after card fees and checks we keep about 27. That’s the floor, because it charges every check to the companion’s first trip. When a companion flies four times a year, we keep about 55. With me paid, we break even at 130 to 262 trips a month, which our forecast reaches in year two. Insurance isn’t in that 27 yet; our first trip measures it.”',
       twenty: [
         'Rubric: basic financial model and forecast. The course asks for cost structure, revenue streams and the path to break-even: the waterfall is the costs, C$75 a journey is the revenue, the line under it is break-even.',
         'Break-even uses running costs after the app is built: about C$7,200 a month with the founder paid at C$3,000 (infrastructure, checks, support, marketing, insurance, bookkeeping). The one-off app build and legal review aren’t in it.',
@@ -405,7 +425,9 @@ export const slides = [
         'The working: C$275 − C$200 − C$8.28 − C$34.48 − C$4.86 = C$27.38. Break-even: C$7,167 ÷ C$27.38 = 262; ÷ C$55.07 = 130. At C$27 we don’t break even in year 2 (231 a month); at C$55 we do.',
         'Forecast: year 1 starts after the 10-trip pilot, so “372 in year 1” and “10 pilot trips by month 6” don’t clash. If asked “which is it?”, say: the pilot first, then year 1.',
         'Every price signal is stated, not paid: buyers offered C$150–400 in interviews; none has paid yet.',
-        'If asked what companions actually expect: 2 trips each a year (dashboard), which keeps about C$46 a trip and puts break-even at about 156 trips a month.',
+        'If asked what companions actually expect: 2 trips each a year (dashboard), which keeps about C$46 a trip and puts break-even at about 156 trips a month (month 23).',
+        'The chart: what we keep each month against about C$7,200 of running costs with the founder paid. Break-even lands in month 22 at C$55 a trip and month 26 at C$27. Months count from the round closing; the ramp inside each year is a straight line (assumption). It stops at year 2, because past that costs would rise with volume.',
+        'The hard follow-up: losses until break-even add up to about C$113,000 (C$55) to C$139,000 (C$27), more than this round. That is why this round is runway to a seed round, and the seed round pays for the rest of the climb.',
       ],
     },
   },

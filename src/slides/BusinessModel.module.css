@@ -197,3 +197,14 @@
 :global(.is-reading) .projTable td {
   font-size: clamp(16px, 4.2vw, 19px);
 }
+
+/* cs6971-final-pitch: the path to break-even above the forecast table. */
+.breakEven {
+  display: grid;
+  gap: 6px;
+}
+
+.withChart {
+  padding-top: 0;
+  gap: 22px;
+}
