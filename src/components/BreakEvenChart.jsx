@@ -2,9 +2,10 @@ import styles from './BreakEvenChart.module.css';
 
 // Slide 9 (cs6971-final-pitch): the path to break-even, as in the course's
 // "Explain the path to breakeven" slide. What we keep each month (trips on the
-// forecast × kept per trip, one line per rate) against flat running costs with
-// the founder paid. Each crossing is marked with its month. Stops at year 2:
-// past that, a flat cost line would flatter us.
+// forecast × kept per trip) against flat running costs with the founder paid.
+// The `main` line (orange) is the one we plan on, and its crossing is marked;
+// `faint` lines show the range around it. Stops at year 2: past that, a flat
+// cost line would flatter us.
 const W = 600;
 const H = 268;
 const X0 = 10;
@@ -20,7 +21,8 @@ export default function BreakEvenChart({ cost, costLabel, trips, lines, segments
     const m = trips.findIndex((t) => t * l.k >= cost) + 1;
     return { ...l, m };
   });
-  const label = crossings.map((c) => `month ${c.m} at ${c.label}`).join(' and ');
+  const main = crossings.find((c) => c.mark) ?? crossings[0];
+  const label = `month ${main.m} at ${main.label}`;
   return (
     <svg
       className={styles.svg}
@@ -40,29 +42,31 @@ export default function BreakEvenChart({ cost, costLabel, trips, lines, segments
         </g>
       ))}
       <line className={styles.cost} x1={X0} y1={y(cost)} x2={X1} y2={y(cost)} />
-      <text className={styles.costLabel} x={X0} y={y(cost) - 12}>
+      <text className={styles.costLabel} x={X0} y={y(cost) + 32}>
         {costLabel}
       </text>
-      {crossings.map((c) => {
+      {[...crossings].sort((a, b) => (a.tone === 'main') - (b.tone === 'main')).map((c) => {
         const pts = trips.map((t, i) => `${x(i + 1).toFixed(1)},${y(t * c.k).toFixed(1)}`).join(' ');
         const end = trips[n - 1] * c.k;
         return (
           <g key={c.label}>
             <polyline className={styles[c.tone]} points={pts} />
-            <text className={styles.endLabel} x={X1 + 12} y={y(end) + 8}>
+            <text className={`${styles.endLabel} ${c.tone === 'faint' ? styles.endFaint : ''}`} x={X1 + 12} y={y(end) + 8}>
               {c.label}
             </text>
           </g>
         );
       })}
-      {crossings.map((c) => (
-        <g key={`m${c.m}`}>
-          <circle className={styles.dot} cx={x(c.m)} cy={y(cost)} r="8" />
-          <text className={styles.month} x={x(c.m)} y={y(cost) + 36} textAnchor="middle">
-            M{c.m}
-          </text>
-        </g>
-      ))}
+      {crossings
+        .filter((c) => c.mark)
+        .map((c) => (
+          <g key={`m${c.m}`}>
+            <circle className={styles.dot} cx={x(c.m)} cy={y(cost)} r="10" />
+            <text className={styles.month} x={x(c.m) - 16} y={y(cost) - 16} textAnchor="end">
+              {c.markLabel ?? `Month ${c.m}`}
+            </text>
+          </g>
+        ))}
     </svg>
   );
 }

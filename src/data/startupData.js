@@ -305,34 +305,37 @@ export const slides = [
   },
 
   // ─── 7 Competition ──────────────────────────────────────────────────
+  // The Gate 1 positioning map (backup A5), updated: airline help depends on
+  // screening. x: one airport → the whole trip; y: unchecked → checked.
   {
     id: 'competition',
     number: 7,
     title: 'Competition',
     layout: 'L3',
-    headline: 'Only Boardwith is checked, stays every connection, and needs no second ticket.',
+    headline: 'Today, trusted help for the whole trip costs a second ticket.',
+    sub: 'Help is either checked for one airport, or unchecked for the whole route.',
+    axes: {
+      x: { from: 'One airport', to: 'The whole trip' },
+      y: { from: 'Unchecked', to: 'Checked' },
+    },
+    // x, y in 0–1. Heights leave room for each two-line label.
     options: [
-      { name: 'Boardwith', cost: 'C$225–325', us: true },
-      { name: 'Airline help', cost: 'Based on screening' },
-      { name: 'Airport escort', cost: 'From C$282.50' },
-      { name: 'Family flies along', cost: 'A second ticket' },
-      { name: 'Matching sites', cost: 'US$25–75' },
-      { name: 'Community groups', cost: 'Free' },
+      { name: 'Airline assistance, based on screening', text: 'Handed over airport by airport', x: 0.05, y: 0.94 },
+      { name: 'Airport escort, from C$282.50', text: 'One airport only', x: 0.05, y: 0.68 },
+      { name: 'Family flies along', text: 'A second ticket plus time off', x: 0.95, y: 0.94, align: 'right' },
+      { name: 'MatchMyFlight, US$25–75', text: 'Checks phone, email and ticket', x: 0.95, y: 0.44, align: 'right' },
+      { name: 'Community groups, free', text: 'Unchecked; prone to scams', x: 0.95, y: 0.2, align: 'right' },
+      { name: 'A kind stranger', text: 'Luck', x: 0.05, y: 0.2 },
     ],
-    // y = yes, n = no, s = sometimes or varies
-    features: [
-      { name: 'Background-checked person', marks: 'yyyynn' },
-      { name: 'One person, every connection', marks: 'ynnyys' },
-      { name: 'Matched on language and needs', marks: 'ynsyss' },
-      { name: 'No second ticket or time off', marks: 'yyynyy' },
+    boardwith: { name: 'Boardwith, C$225–325', text: 'Checked, the whole trip, no second ticket. Not yet proven.', x: 0.95, y: 0.69 },
+    sources: [
+      'Company websites, September 2026 (MatchMyFlight, TravelSakha, ALLWAYS, Marhaba). DGCA CAR, 31 October 2025. Interviews, September 2026.',
     ],
-    legend: 'Sometimes, or varies',
-    sources: ['Company websites reviewed September 2026: MatchMyFlight (matching site), ALLWAYS at Toronto Pearson (airport escort). DGCA revised CAR on wheelchair services, 31 October 2025. Interviews, September 2026.'],
     timing: { five: 22, twenty: 22 },
     notes: {
       five: '“Families have options, and they all help. Airline help depends on screening, and it changes hands at every gate. Flying along costs a second ticket. Matching sites and community groups don’t check anyone. Boardwith is the only option that is checked, stays through every connection, and doesn’t need a second ticket.”',
       twenty: [
-        'Rubric: benefit, competitive advantage and differentiation. Name each option’s strength before its gap; the course says never put competitors down.',
+        'Rubric: benefit, competitive advantage and differentiation. The map: one airport to the whole trip (across), unchecked to checked (up). Only two options sit top right: a family member flying along, which costs a second ticket, and Boardwith. Name each option’s strength before its gap; the course says never put competitors down.',
         'Airline help “based on screening”: since October 2025, India’s regulator lets airlines charge for wheelchair help when a passenger has no disability or reduced mobility, so whether it’s free depends on that check.',
         'If asked “what stops MatchMyFlight adding checks?”: nothing technical. It has a head start with our exact customers. Our edge is checks on both sides, the held payment and a checked companion pool on one corridor. Never say we have no competition.',
         'If asked “why won’t airlines do this?”: a route like Ahmedabad–Dubai–Toronto–Fredericton can involve several airlines; a person who stays across all of it is outside their model. Airports and airline desks could be a channel later.',
@@ -379,7 +382,7 @@ export const slides = [
         { key: 'kept', label: 'We keep', value: 27.38, display: '≈ C$27', kind: 'kept' },
       ],
     },
-    under: '**Break-even:** 130–262 trips a month, founder paid: month 22 at C$55 a trip (a companion flying 4 times a year), month 26 at C$27. Insurance and team time are in the running costs, not yet in the C$27.',
+    under: '**Break-even:** about 196 trips a month at ≈ C$37 a trip, the harmonic mean of C$27 and C$55 (not every companion flies 4 times a year), founder paid: month 24 on our forecast.',
     // Path to break-even: what we keep each month (trips × kept per trip)
     // against running costs with the founder paid (about C$7,200 a month).
     // Monthly trips follow the forecast (pilot 10, year 1 372, year 2 2,772),
@@ -391,9 +394,12 @@ export const slides = [
       costLabel: 'Running costs, founder paid',
       yMax: 23000,
       trips: [0, 0, 1, 2, 3, 4, 15, 17.9, 20.8, 23.7, 26.6, 29.5, 32.5, 35.4, 38.3, 41.2, 44.1, 47, 60, 91.1, 122.2, 153.3, 184.4, 215.5, 246.5, 277.6, 308.7, 339.8, 370.9, 402],
+      // The orange line: the harmonic mean of C$27 (1 trip a year) and C$55
+      // (4 trips a year), because not every companion flies 4 times.
       lines: [
-        { k: 55.07, label: 'C$55 a trip', tone: 'high' },
-        { k: 27.38, label: 'C$27 a trip', tone: 'low' },
+        { k: 55.07, label: 'C$55', tone: 'faint' },
+        { k: 36.58, label: '≈ C$37', tone: 'main', mark: true, markLabel: 'Break-even, month 24' },
+        { k: 27.38, label: 'C$27', tone: 'faint' },
       ],
       segments: [
         { from: 1, to: 6, label: 'Pilot' },
@@ -413,11 +419,11 @@ export const slides = [
       columns: { journeys: 'journeys', revenue: 'at C$75 kept' },
     },
     sources: [
-      'Stripe, Certn + OneID, Stripe Identity (US$1.50), 15% HST. Running costs ≈ C$7,200/month, founder paid; ramp straight within each year (assumption).',
+      'Stripe, Certn, OneID, Stripe Identity, 15% HST. Costs ≈ C$7,200/month, founder paid. C$37: harmonic mean of C$27 and C$55.',
     ],
     timing: { five: 33, twenty: 33 },
     notes: {
-      five: '“Here’s one trip. The family pays 275 dollars, the companion earns 200, and after card fees and checks we keep about 27. That’s the floor, because it charges every check to the companion’s first trip. When a companion flies four times a year, we keep about 55. With me paid, we break even at 130 to 262 trips a month, which our forecast reaches in year two. Insurance isn’t in that 27 yet; our first trip measures it.”',
+      five: '“Here’s one trip. The family pays 275 dollars, the companion earns 200, and after card fees and checks we keep about 27. That’s the floor, because it charges every check to the companion’s first trip. When a companion flies four times a year, we keep about 55. Not every companion flies four times, so on average we keep about 37 dollars, and with me paid we break even at about 196 trips a month: month 24 on our forecast.”',
       twenty: [
         'Rubric: basic financial model and forecast. The course asks for cost structure, revenue streams and the path to break-even: the waterfall is the costs, C$75 a journey is the revenue, the line under it is break-even.',
         'Break-even uses running costs after the app is built: about C$7,200 a month with the founder paid at C$3,000 (infrastructure, checks, support, marketing, insurance, bookkeeping). The one-off app build and legal review aren’t in it.',
@@ -426,8 +432,9 @@ export const slides = [
         'Forecast: year 1 starts after the 10-trip pilot, so “372 in year 1” and “10 pilot trips by month 6” don’t clash. If asked “which is it?”, say: the pilot first, then year 1.',
         'Every price signal is stated, not paid: buyers offered C$150–400 in interviews; none has paid yet.',
         'If asked what companions actually expect: 2 trips each a year (dashboard), which keeps about C$46 a trip and puts break-even at about 156 trips a month (month 23).',
-        'The chart: what we keep each month against about C$7,200 of running costs with the founder paid. Break-even lands in month 22 at C$55 a trip and month 26 at C$27. Months count from the round closing; the ramp inside each year is a straight line (assumption). It stops at year 2, because past that costs would rise with volume.',
-        'The hard follow-up: losses until break-even add up to about C$113,000 (C$55) to C$139,000 (C$27), more than this round. That is why this round is runway to a seed round, and the seed round pays for the rest of the climb.',
+        'The chart: what we keep each month against about C$7,200 of running costs with the founder paid. The orange line is ≈ C$37 a trip, the harmonic mean of C$27 and C$55: break-even at about 196 trips a month, month 24. The faint lines are the range: month 22 at C$55, month 26 at C$27. Months count from the round closing; the ramp inside each year is a straight line (assumption). It stops at year 2, because past that costs would rise with volume.',
+        'If asked “why the harmonic mean?”: it’s our conservative case. It works out to companions flying about 1.3 times a year; our dashboard says they expect 2, which would keep C$46 a trip (month 23). Insurance and team time are in the running costs, not yet in the C$27.',
+        'The hard follow-up: losses until break-even add up to about C$128,000 at C$37 a trip (C$113,000–139,000 across the range), more than this round. That is why this round is runway to a seed round, and the seed round pays for the rest of the climb.',
       ],
     },
   },

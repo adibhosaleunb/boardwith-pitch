@@ -5,7 +5,7 @@ import Research from './Research.jsx';
 import Solution from './Solution.jsx';
 import Prototype from './Prototype.jsx';
 import MarketSize from './MarketSize.jsx';
-import Compare from './Compare.jsx';
+import Competition from './Competition.jsx';
 import TeamValues from './TeamValues.jsx';
 import BusinessModel from './BusinessModel.jsx';
 import Roadmap from './Roadmap.jsx';
@@ -23,7 +23,7 @@ const COMPONENTS = {
   solution: Solution,
   prototype: Prototype,
   market: MarketSize,
-  competition: Compare,
+  competition: Competition,
   team: TeamValues,
   'trip-money': BusinessModel,
   ask: Roadmap,

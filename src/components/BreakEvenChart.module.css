@@ -34,20 +34,29 @@
   fill: var(--bw-grey-600);
 }
 
-.high,
-.low {
+.main,
+.faint {
   fill: none;
-  stroke-width: 5;
   stroke-linejoin: round;
   stroke-linecap: round;
 }
 
-.high {
-  stroke: var(--bw-teal-700);
+/* The line we plan on: orange, the chart's one highlight. */
+.main {
+  stroke: var(--bw-orange-400);
+  stroke-width: 6;
 }
 
-.low {
+/* The range around it: thin teal. */
+.faint {
   stroke: var(--bw-teal-500);
+  stroke-width: 2.5;
+  opacity: 0.55;
+}
+
+.endFaint {
+  font-weight: 500;
+  fill: var(--bw-grey-600);
 }
 
 .endLabel {
@@ -59,15 +68,15 @@
 
 .dot {
   fill: var(--bw-paper);
-  stroke: var(--bw-teal-900);
-  stroke-width: 3.5;
+  stroke: var(--bw-orange-ink);
+  stroke-width: 4;
 }
 
 .month {
   font-family: var(--font-display);
-  font-size: 26px;
+  font-size: 28px;
   font-weight: 600;
-  fill: var(--bw-teal-900);
+  fill: var(--bw-orange-ink);
 }
 
 :global(.is-reading) .svg {
