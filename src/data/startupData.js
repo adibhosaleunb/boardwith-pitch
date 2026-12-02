@@ -145,7 +145,7 @@ export const slides = [
     number: 3,
     title: 'Research',
     layout: 'L4',
-    headline: '401 survey responses and 50+ customer interviews shaped what we built.',
+    headline: '400+ surveys and 50+ customer interviews shaped what we built.',
     sub: 'Survey, April–May 2026 · 50+ interviews at Fredericton airport and by phone, 6 documented in depth',
     stats: [
       { value: '59%', label: 'found trustworthy help for someone flying alone hard to find' },
@@ -174,7 +174,7 @@ export const slides = [
     ],
     timing: { five: 27, twenty: 27 },
     notes: {
-      five: '“We surveyed 401 people and interviewed more than 50 families and travellers. 59% found trustworthy help hard to find. 77% said verified identity is what makes them trust a co-passenger. And 58% of people who arrange travel for others would use us. We were wrong about age: the need follows being alone and new to flying. So we start with parents flying alone for the first time.”',
+      five: '“We surveyed more than 400 people and interviewed more than 50 families and travellers. 59% found trustworthy help hard to find. 77% said verified identity is what makes them trust a co-passenger. And 58% of people who arrange travel for others would use us. We were wrong about age: the need follows being alone and new to flying. So we start with parents flying alone for the first time.”',
       twenty: [
         'Rubric: problem justified with data, and market viability. Say the numbers, then what changed because of them.',
         'If asked about the sample: we spoke with 50+ people at Fredericton airport and by phone, and documented 6 in depth; five of those six came through my own network, and the survey went through our channels. That’s why the pilot asks for a refundable deposit at the full fare: a friendly sample can’t fake a payment.',
