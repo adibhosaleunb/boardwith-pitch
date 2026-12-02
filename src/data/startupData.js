@@ -145,8 +145,8 @@ export const slides = [
     number: 3,
     title: 'Research',
     layout: 'L4',
-    headline: '401 survey responses and six interviews shaped what we built.',
-    sub: 'Survey, April–May 2026 · interviews, September · 50+ conversations at Fredericton airport',
+    headline: '401 survey responses and 50+ customer interviews shaped what we built.',
+    sub: 'Survey, April–May 2026 · 50+ interviews at Fredericton airport and by phone, 6 documented in depth',
     stats: [
       { value: '59%', label: 'found trustworthy help for someone flying alone hard to find' },
       { value: '77%', label: 'chose verified identity as the top reason to trust a co-passenger' },
@@ -170,14 +170,14 @@ export const slides = [
     },
     sources: [
       'Survey of 401 respondents, April–May 2026 (LinkedIn, UNB groups, community groups and in person); 58% is of the 98 respondents who arrange travel for others.',
-      'Six interviews, September 2026, and 50+ conversations at Fredericton airport and by phone.',
+      '50+ customer interviews at Fredericton airport and by phone; 6 documented in depth, September 2026.',
     ],
     timing: { five: 27, twenty: 27 },
     notes: {
-      five: '“We surveyed 401 people and interviewed six families and travellers. 59% found trustworthy help hard to find. 77% said verified identity is what makes them trust a co-passenger. And 58% of people who arrange travel for others would use us. We were wrong about age: the need follows being alone and new to flying. So we start with parents flying alone for the first time.”',
+      five: '“We surveyed 401 people and interviewed more than 50 families and travellers. 59% found trustworthy help hard to find. 77% said verified identity is what makes them trust a co-passenger. And 58% of people who arrange travel for others would use us. We were wrong about age: the need follows being alone and new to flying. So we start with parents flying alone for the first time.”',
       twenty: [
         'Rubric: problem justified with data, and market viability. Say the numbers, then what changed because of them.',
-        'If asked about the sample: five of six interviews came through my own network, and the survey went through our channels. That’s why the pilot asks for a refundable deposit at the full fare: a friendly sample can’t fake a payment.',
+        'If asked about the sample: we spoke with 50+ people at Fredericton airport and by phone, and documented 6 in depth; five of those six came through my own network, and the survey went through our channels. That’s why the pilot asks for a refundable deposit at the full fare: a friendly sample can’t fake a payment.',
         'If asked “who would not buy?”: a couple aged 64 and 60 managed fine (“I am 64, not 84”), and one student needed only an hour of help at his connection.',
       ],
     },
