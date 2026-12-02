@@ -350,22 +350,30 @@ export const slides = [
   },
 
   // ─── 8 Team ─────────────────────────────────────────────────────────
+  // Classroom version: the course team is the founder alone.
   {
     id: 'team',
     number: 8,
     title: 'Team',
     layout: 'L4',
-    headline: 'A team that has lived the problem and built trust systems before.',
+    headline: 'A founder who has lived the problem and built trust systems before.',
+    founderRole: 'Founder & CEO · Master of Computer Science, UNB',
+    proofs: [
+      { icon: 'plane', title: 'Lived the problem twice', detail: 'His own first flight alone to study in Canada, then his mother’s first solo trip, Fredericton to Indore.' },
+      { icon: 'id', title: 'Built identity verification before', detail: 'At Copart (2021–25), ID checks for user registration: the core of our trust checks.' },
+      { icon: 'code', title: 'Builds the product himself', detail: '6+ years in production software; built our team console and runs the live pilot.' },
+      { icon: 'research', title: 'Full-time, with research backing', detail: 'Mitacs Accelerate approved 1 December 2026, with Dr. Kenneth Kent at UNB.' },
+    ],
     supportTitle: 'Supported by',
     support: 'Mitacs Accelerate (approved), with Dr. Kenneth Kent, UNB · Energia Ventures (incubator) · JHSC Ventures Summer Institute · Chris Ramsey, mentor',
-    sources: ['Team members’ professional histories. Mitacs Accelerate internship, approved 1 December 2026.'],
-    timing: { five: 24, twenty: 24 },
+    sources: ['Founder’s professional history. Mitacs Accelerate internship, approved 1 December 2026.'],
+    timing: { five: 25, twenty: 25 },
     notes: {
-      five: '“Why us? I lived this twice, and I built identity verification at Copart. Adarsh, our CTO, is a software architect at Tavant and built our sign-up, ID check and payments. Shivani runs companion recruitment and support. And today, Mitacs approved my internship, so I can work on Boardwith full-time.”',
+      five: '“Why me? I’ve lived this problem twice: my own first flight alone, and my mother’s. At Copart I built identity verification, the same kind of check Boardwith runs on every companion, and I built our pilot’s team console myself. And today, Mitacs approved my internship, so I’m on Boardwith full-time.”',
       twenty: [
-        'Rubric: team clearly presented, values aligned with the problem. Each person’s first line ties them to trust: lived it, checks it, supports it.',
+        'Rubric: team clearly presented, values aligned with the problem. Each line ties you to the problem: you lived it, you’ve built the checks before, you build the product, and you’re full-time on it.',
         'Mitacs Accelerate: approved on 1 December 2026, with Dr. Kenneth Kent (UNB) as academic supervisor. We paid our share (C$8,615) up front; Mitacs turns it into C$15,000, paid to the founder over the 4-month internship. We’re also incubated at Energia Ventures.',
-        'If asked about time: Adarsh and Shivani give 15–20 hours a week each. The founders’ split and vesting are agreed and get signed before the SAFE closes.',
+        'If asked who else is involved: in this course I’m the only team member. Outside it, two part-time co-founders support engineering (sign-up, ID check and deposit) and operations (companion recruitment and support).',
       ],
     },
   },

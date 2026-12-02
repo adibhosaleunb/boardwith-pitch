@@ -7,6 +7,7 @@ import Prototype from './Prototype.jsx';
 import MarketSize from './MarketSize.jsx';
 import Competition from './Competition.jsx';
 import TeamValues from './TeamValues.jsx';
+import Founder from './Founder.jsx';
 import BusinessModel from './BusinessModel.jsx';
 import Roadmap from './Roadmap.jsx';
 import Closing from './Closing.jsx';
@@ -24,7 +25,7 @@ const COMPONENTS = {
   prototype: Prototype,
   market: MarketSize,
   competition: Competition,
-  team: TeamValues,
+  team: Founder, // cs6971-final-pitch-solo: the founder alone (TeamValues on cs6971-final-pitch)
   'trip-money': BusinessModel,
   ask: Roadmap,
   close: Closing,

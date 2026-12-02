@@ -1,5 +1,7 @@
 # Boardwith investor deck
 
+> **Branch `cs6971-final-pitch-solo`** (1 December 2026): the classroom submission and presentation for CS 6971, where the founder is the whole team. Same as `cs6971-final-pitch` except slide 8, which presents the founder alone (`Founder.jsx`): photo, name, and four reasons he fits the problem (lived it twice, built identity verification at Copart, builds the product himself, full-time through Mitacs). `cs6971-final-pitch` keeps the three-person team for investors.
+>
 > **Branch `cs6971-final-pitch`** (1 December 2026): the CS 3971/6971 final pitch, 7 or 9 December 2026. **5 minutes, 11 slides, then Q&A.** Built from `final-pitch` and ordered to the course's "How to pitch" structure (Dominic Blakely, 30 November 2026). Traction is the Boardwith dashboard on 1 December 2026; Mitacs Accelerate was approved that day. Deployed on Vercel (`vercel.json`); give it its own Vercel project that tracks this branch.
 >
 > | # | Slide (course order) | Rubric line it answers |
@@ -11,7 +13,7 @@
 > | 5 | Prototype: four app screens from the Figma prototype (sign-up, the two checks, your match, the refundable deposit), each with the live pilot's status; tests, insights, next | Prototype / proof of concept |
 > | 6 | Market: TAM C$134–193M, SAM C$41–59M, SOM ≈ C$6M bookings in year 3 (circles to scale); year 1, after the pilot: 372 | Target market and viability |
 > | 7 | Competition: the positioning map (one airport → the whole trip; unchecked → checked), Boardwith alone top right without a second ticket; airline assistance "based on screening" | Benefit, competitive advantage, differentiation |
-> | 8 | Team: photos, roles, a first line tying each person to the problem; Mitacs (approved) and supporters | Team, values aligned with the problem |
+> | 8 | Team: on `-solo`, the founder alone with four reasons he fits the problem; on `cs6971-final-pitch`, the three founders. Mitacs (approved) and supporters on both | Team, values aligned with the problem |
 > | 9 | Financial model: the C$275 → ≈ C$27 waterfall; a path-to-break-even chart (what we keep each month at ≈ C$37 a trip, the harmonic mean of C$27 and C$55, against ≈ C$7,200 of running costs, founder paid: break-even month 24; C$27 and C$55 as faint range lines); the forecast table with a pilot row (10 trips) before years 1–3 | Basic financial model and forecast |
 > | 10 | Road map, traction and ask: 17 travellers, 5 companions, 1 match, 22 sign-ups in 30 days; dated milestones; C$100,000 as 12 months of runway to a seed round, use of funds with amounts (founder paid months 5–12; Mitacs pays months 1–4); what this room can give | Ask |
 > | 11 | Close: logo, "The gates change. The face doesn't.", "With Boardwith, you can match right, so you travel light.", contact | Easy follow-up (the course's last step) |
