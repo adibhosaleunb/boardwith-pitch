@@ -1,0 +1,13 @@
+.qr {
+  display: block;
+  flex: none;
+  line-height: 0;
+}
+
+.paper {
+  fill: var(--bw-paper);
+}
+
+.ink {
+  fill: var(--bw-teal-900);
+}

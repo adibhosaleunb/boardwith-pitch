@@ -2,3 +2,19 @@
 .close {
   font-weight: 600;
 }
+
+/* Contact details on the left, the QR code to their right, bottoms aligned. */
+.contactRow {
+  display: flex;
+  align-items: flex-end;
+  gap: 72px;
+}
+
+.contactRow p + p {
+  margin-top: 2px;
+}
+
+/* On a phone the reader is already on the device the code would open. */
+:global(.is-reading) .qr {
+  display: none;
+}
