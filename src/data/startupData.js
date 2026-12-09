@@ -96,7 +96,7 @@ export const slides = [
       twenty: [
         'The hook is the story (the course’s third kind of hook: the problem itself). Open cold, before your name. Slow down on “Nobody.” and “She got lucky.”',
         'The slide carries what the course asks of a title slide: name and logo, the sector (travel companions), and how to reach you.',
-        'Hard stop at 5:00. The script runs about 4:50; rehearse to 4:40 so a pause doesn’t cost you the close on slide 11.',
+        'Hard stop at 5:00. The script runs about 4:40 at a calm pace, which leaves 20 seconds for a pause or a stumble before the close on slide 11.',
       ],
     },
   },
