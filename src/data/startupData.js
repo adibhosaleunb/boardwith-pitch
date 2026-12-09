@@ -246,9 +246,9 @@ export const slides = [
       { title: 'Next', text: 'A mobile app (React Native): matching, checks, payment and trip chat in one flow.' },
     ],
     sources: ['Screens: Boardwith app UI v2 (Figma), sample data. Boardwith pilot and dashboard, 27 October–1 December 2026. JHSC Accelerator Prototype Funding, November 2026.'],
-    timing: { five: 29, twenty: 29 },
+    timing: { five: 25, twenty: 29 },
     notes: {
-      five: '“Our pilot went live on October 27th, and these are the app screens we’re building on it. Families and companions sign up at boardwith.com, Stripe Identity checks their IDs, and our team console screens and matches them. The deposit payment is built and opens after our legal review. Twenty-two sign-ups in the last month gave us our first match. Prototype funding now pays for that first trip end to end, and the mobile app comes next.”',
+      five: '“Our pilot went live on October 27th, and these are the app screens we’re building on it. Families and companions sign up at boardwith.com, Stripe Identity checks their IDs, and our team console screens and matches them. Twenty-two sign-ups in the last month gave us our first match. Prototype funding now pays for that first trip, end to end.”',
       twenty: [
         'Rubric: prototype quality, understandable and well explained. The course’s order on this slide: progress (the four steps), tests, insights, vision.',
         'Built by: the sign-up API, Stripe Identity and the deposit by Adarsh; the team console by Aditya. Trip chat and masked calls are not built yet: say “next”, never “live”.',
@@ -337,9 +337,9 @@ export const slides = [
     sources: [
       'Company websites, September 2026 (MatchMyFlight, TravelSakha, ALLWAYS, Marhaba). DGCA CAR, 31 October 2025. Interviews, September 2026.',
     ],
-    timing: { five: 22, twenty: 22 },
+    timing: { five: 19, twenty: 22 },
     notes: {
-      five: '“Families have options, and they all help. Airline help depends on screening, and it changes hands at every gate. Flying along costs a second ticket. Matching sites and community groups don’t check anyone. Boardwith is the only option that is checked, stays through every connection, and doesn’t need a second ticket.”',
+      five: '“Airline help depends on screening, and it changes hands at every gate. Flying along costs a second ticket. Matching sites and community groups don’t check anyone. Boardwith is the only option that is checked, stays through every connection, and doesn’t need a second ticket.”',
       twenty: [
         'Rubric: benefit, competitive advantage and differentiation. The map: one airport to the whole trip (across), unchecked to checked (up). Only two options sit top right: a family member flying along, which costs a second ticket, and Boardwith. Name each option’s strength before its gap; the course says never put competitors down.',
         'Airline help “based on screening”: since October 2025, India’s regulator lets airlines charge for wheelchair help when a passenger has no disability or reduced mobility, so whether it’s free depends on that check.',
@@ -367,9 +367,9 @@ export const slides = [
     supportTitle: 'Supported by',
     support: 'Mitacs Accelerate (approved), with Dr. Kenneth Kent, UNB · Energia Ventures (incubator) · JHSC Ventures Summer Institute · Chris Ramsey, mentor',
     sources: ['Founder’s professional history. Mitacs Accelerate internship, approved 1 December 2026.'],
-    timing: { five: 25, twenty: 25 },
+    timing: { five: 22, twenty: 25 },
     notes: {
-      five: '“Why me? I’ve lived this problem twice: my own first flight alone, and my mother’s. At Copart I built identity verification, the same kind of check Boardwith runs on every companion, and I built our pilot’s team console myself. And today, Mitacs approved my internship, so I’m on Boardwith full-time.”',
+      five: '“Why me? I’ve lived this problem twice: my own first flight alone, and my mother’s. At Copart I built identity verification, the same kind of check Boardwith runs on every companion, and I built our pilot’s team console myself. This month, Mitacs approved my internship with UNB, so I’m on Boardwith full-time.”',
       twenty: [
         'Rubric: team clearly presented, values aligned with the problem. Each line ties you to the problem: you lived it, you’ve built the checks before, you build the product, and you’re full-time on it.',
         'Mitacs Accelerate: approved on 1 December 2026, with Dr. Kenneth Kent (UNB) as academic supervisor. We paid our share (C$8,615) up front; Mitacs turns it into C$15,000, paid to the founder over the 4-month internship. We’re also incubated at Energia Ventures.',
@@ -435,9 +435,9 @@ export const slides = [
     sources: [
       'Stripe, Certn, OneID, Stripe Identity, 15% HST. Costs ≈ C$7,200/month, founder paid. C$37: harmonic mean of C$27 and C$55.',
     ],
-    timing: { five: 33, twenty: 33 },
+    timing: { five: 32, twenty: 33 },
     notes: {
-      five: '“Here’s one trip. The family pays 275 dollars, the companion earns 200, and after card fees and checks we keep about 27. That’s the floor, because it charges every check to the companion’s first trip. When a companion flies four times a year, we keep about 55. Not every companion flies four times, so on average we keep about 37 dollars, and with me paid we break even at about 196 trips a month: month 24 on our forecast.”',
+      five: '“Here’s one trip. The family pays 275 dollars, the companion earns 200, and after card fees and checks we keep about 27. That’s our floor. When a companion flies four times a year, the checks are spread across trips and we keep about 55. Not every companion flies four times, so we plan on about 37 a trip. With me paid, we break even at about 196 trips a month: month 24 on our forecast.”',
       twenty: [
         'Rubric: basic financial model and forecast. The course asks for cost structure, revenue streams and the path to break-even: the waterfall is the costs, C$75 a journey is the revenue, the line under it is break-even.',
         'Break-even uses running costs after the app is built: about C$7,200 a month with the founder paid at C$3,000 (infrastructure, checks, support, marketing, insurance, bookkeeping). The one-off app build and legal review aren’t in it.',
@@ -497,9 +497,9 @@ export const slides = [
     sources: [
       'Boardwith dashboard, 1 December 2026 (9 of the 22 sign-ups came in the last 7 days). JHSC Accelerator Prototype Funding, November 2026. Mitacs Accelerate, approved 1 December 2026; our C$8,615 share is paid and funds the founder for months 1–4. Use of funds: runway model, 1 December 2026.',
     ],
-    timing: { five: 30, twenty: 30 },
+    timing: { five: 26, twenty: 30 },
     notes: {
-      five: '“Seventeen travellers and five companions are on our waitlist, with 22 sign-ups in the last 30 days. We’re raising 100,000 dollars on a SAFE: twelve months of runway to our seed round, with me full-time throughout. It pays for the app, checks and support for paid, insured trips, and outreach to reach 31 journeys a month. From this room, we’d value introductions to angel investors, an insurance broker and a New Brunswick lawyer.”',
+      five: '“Seventeen travellers and five companions are on our waitlist. We’re raising 100,000 dollars on a SAFE: twelve months of runway to our seed round, with me full-time throughout. It pays for the app, checks, insurance and outreach, to reach 31 journeys a month. From this room, we’d value introductions to angel investors, an insurance broker and a New Brunswick lawyer.”',
       twenty: [
         'The course: a measurable road map (dates and metrics) and a clear ask (money, plus connections and advice). The follow-up details are on slide 11.',
         'Update the numbers the night before from the dashboard: `where.numbers` here, and the same sentence in the script. Don’t round up: “signed up” is not “onboarded”, and a match is not a booked trip.',
