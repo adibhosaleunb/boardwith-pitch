@@ -7,11 +7,11 @@
 > | # | Slide (course order) | Rubric line it answers |
 > | --- | --- | --- |
 > | 1 | Introduction and hook: logo, sector, contact; the story is the hook | Organized, professional, enthusiastic |
-> | 2 | Problem: airline help stops at each gate (45 min, 25–30 min, 30%+) | Problem and pain points, justified with data |
+> | 2 | Problem: airline help stops at each gate (45 min, 25–30 min, ≈30%) | Problem and pain points, justified with data |
 > | 3 | Research: 59%, 77%, 58%; what we heard; what we changed | Problem and market, justified with data |
 > | 4 | Solution and value proposition: "Peace of mind for families, without buying a second ticket." | Value proposition |
 > | 5 | Prototype: four app screens from the Figma prototype (sign-up, the two checks, your match, the refundable deposit), each with the live pilot's status; tests, insights, next | Prototype / proof of concept |
-> | 6 | Market: TAM C$134–193M, SAM C$41–59M, SOM ≈ C$6M bookings in year 3 (circles to scale); year 1, after the pilot: 372 | Target market and viability |
+> | 6 | Market: TAM C$198–285M, SAM C$28.7–41.5M, SOM ≈ C$5.5M bookings in year 3 (circles to scale); year 1, after the pilot: 372 | Target market and viability |
 > | 7 | Competition: the positioning map (one airport → the whole trip; unchecked → checked), Boardwith alone top right without a second ticket; airline assistance "based on screening" | Benefit, competitive advantage, differentiation |
 > | 8 | Team: on `-solo`, the founder alone with four reasons he fits the problem; on `cs6971-final-pitch`, the three founders. Mitacs (approved) and supporters on both | Team, values aligned with the problem |
 > | 9 | Financial model: the C$275 → ≈ C$27 waterfall; a path-to-break-even chart (what we keep each month at ≈ C$37 a trip, the harmonic mean of C$27 and C$55, against ≈ C$7,200 of running costs, founder paid: break-even month 24; C$27 and C$55 as faint range lines); the forecast table with a pilot row (10 trips) before years 1–3 | Basic financial model and forecast |
